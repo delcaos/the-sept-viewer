@@ -8,7 +8,6 @@ import{S as e,bt as t,ht as n,l as r,m as i,n as a,p as o,r as s,t as c,u as l,x
     <nav aria-label="Workspace">
       <a href="?house=workshop" aria-current="page">${d(`cube`)}Workshop</a>
       <a href="?house=outside">${d(`section`)}Building tour</a>
-      <a href="?house=air">${d(`air`)}Draught</a>
       ${`<a class="engineering" href="./engineering/">${d(`measure`)}Engineering</a>`}
     </nav>
     <div class="header-actions">${w(`keys`,`keyboard`,`Keyboard shortcuts`)}
