@@ -9,7 +9,7 @@
 <path d="M70.46 200H421.54M70.46 194v12M421.54 194v12" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="246" y="191" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">453 wide</text>
 <rect x="70.46" y="247.7" width="351.07" height="567.3" fill="#34515e" rx="4.65" />
-<rect x="107.73" y="307.38" width="276.54" height="466.55" fill="#def0eb" rx="0" />
+<rect x="107.73" y="295.75" width="276.54" height="478.18" fill="#def0eb" rx="0" />
 <rect x="85.96" y="266.3" width="320.07" height="530.1" fill="none" rx="2" stroke="#7ce5d2" stroke-width="1.8" stroke-dasharray="6 3"/>
 <circle cx="412.24" cy="805.7" r="6.9750000000000005" fill="#9cafb3"/>
 <circle cx="412.24" cy="805.7" r="2.325" fill="#173844"/>
@@ -55,13 +55,13 @@
 <circle cx="301.41" cy="257" r="2.325" fill="#173844"/>
 <circle cx="190.59" cy="257" r="6.9750000000000005" fill="#f1ae4c"/>
 <circle cx="190.59" cy="257" r="2.325" fill="#173844"/>
-<path d="M190.59 357.38H301.41M190.59 351.38v12M301.41 351.38v12" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
-<text x="246" y="348.38" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">143 pitch</text>
+<path d="M190.59 345.75H301.41M190.59 339.75v12M301.41 339.75v12" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="246" y="336.75" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">143 pitch</text>
 <text x="246" y="437" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#08776f" text-anchor="middle">CLEAR OPENING</text>
-<text x="246" y="473" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#173844" text-anchor="middle">356.83 × 602</text>
+<text x="246" y="473" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#173844" text-anchor="middle">356.83 × 617</text>
 <text x="246" y="508" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">413 × 684 × 5 glass</text>
 <text x="246" y="554" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#173844" text-anchor="middle">Frame height 732</text>
-<text x="246" y="582" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">Top rail 77   /   Bottom 53</text>
+<text x="246" y="582" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">Top rail 62   /   Bottom 53</text>
 <text x="246" y="647" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#08776f" text-anchor="middle">Glass edge shown dashed</text>
 <text x="40" y="851" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#173844" text-anchor="start">Gold pairs at ±71.5    /    Side rows at ±214.5</text>
 <text x="40" y="877" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">Frame +52 to +784    /    Glass +76 to +760</text>

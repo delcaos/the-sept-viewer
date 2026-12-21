@@ -1,4 +1,4 @@
-import{L as e,t}from"./star-CkEHkMTl.js";import{t as n}from"./icons-DVpantzu.js";var r=e=>document.getElementById(e);function i(e=!1){return`
+import{L as e,t}from"./star-BvecHqoJ.js";import{t as n}from"./icons-DVpantzu.js";var r=e=>document.getElementById(e);function i(e=!1){return`
   <header>
     <a class="brand" href="./"><img src="${t}" alt="">The Sept</a>
     <span class="location">${e?`Engineering &nbsp; / &nbsp; Draught`:`Building tour &nbsp; / &nbsp; Two-storey sauna`}</span>

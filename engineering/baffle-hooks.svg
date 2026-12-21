@@ -92,7 +92,7 @@
     <polygon class="metal" points="99.6,-31 101.6,-31 101.6,-8 99.6,-8"/>
     <polygon class="tile" points="0,55 369,55 369,70 0,70"/>
     <polygon class="orange" points="0,70 379,70 379,55 381,55 381,72 0,72"/>
-    <polygon class="metal" points="428,0 430,0 430,75 462.5,75 464,77 428,77"/>
+    <polygon class="metal" points="428,0 430,0 430,70 462.5,70 464,72 428,72"/>
     <polygon class="handle" points="470,24 475,24 475,100 470,100"/>
   </g>
   <path class="rule" stroke-dasharray="6 5" d="M42 1067V1306M38 1350H1342"/>
@@ -114,7 +114,7 @@
     <text x="1338" y="1139" class="bold" text-anchor="end">55 mm</text><text x="1030" y="1180">Steel seat</text>
     <text x="1338" y="1180" class="bold" text-anchor="end">70 mm</text><text x="1030" y="1221">Fire face</text>
     <text x="1338" y="1221" class="bold" text-anchor="end">72 mm</text><text x="1030" y="1262">Airwash lip</text>
-    <text x="1338" y="1262" class="bold" text-anchor="end">77 mm</text>
-  <text x="1030" y="1320" class="bold">Fire face 5 mm above the lip</text>
+    <text x="1338" y="1262" class="bold" text-anchor="end">72 mm</text>
+  <text x="1030" y="1320" class="bold">Fire face level with the lip</text>
   <text x="38" y="1386" class="small">Plan arrows show hook nose direction. Turn the opposite way for removal. Verify welds, retention, hot movement, draught and emissions before use.</text>
 </svg>

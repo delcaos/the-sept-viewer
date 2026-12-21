@@ -6,7 +6,7 @@
     <nav><a href="../?house=workshop">Workshop</a><a href="../?house=outside">Building tour</a>
     <a href="./" aria-current="false">Engineering</a></nav></header>
   <main class="paper">
-    <div class="stamp"><a href="./">← Engineering</a><span>Model fcc0c9b25081</span></div>
+    <div class="stamp"><a href="./">← Engineering</a><span>Model e03c69553b33</span></div>
     <h1>Stove, glazing and draught</h1><p class="notice">Concept dimensions for review only. Verify fit, materials, loads, clearances and operating limits with the responsible specialists before fabrication.</p><p><a href="../?house=workshop">Workshop</a> · <a href="../?house=workshop&amp;focus=doors">Loading doors</a> · <a href="../?house=workshop&amp;focus=assembly">Lift and shaft</a> · <a href="../?house=sauna&amp;plan=1">Sauna</a> · <a href="benches.svg">Room section</a> · <a href="plans.svg">Floor plans</a></p>
 <p>The three lower doors face the <a href="../?house=storage">firewood aisle</a>. From the aisle, the hinges are on the left and the handles and lift buttons are on the right. The feed door and the front of the rack are 2.84 m apart, measured in a straight line between their centres in plan. The propane controls sit around the corner, beyond the door swing.</p>
 <p>The nominal diameter is twice the distance from the centre to the outside face of a pane. The seven intakes draw sauna air through the posts, separate from the lift shaft.</p>
@@ -60,12 +60,12 @@
 <p><a href="glazing-pattern.svg"><img src="glazing-pattern.svg" alt="Room-side hole coordinates and comparison of the four fastener layouts"></a></p>
 <p><strong>7 one-piece frames, 112 M6 studs, 112 recessed stops and 112 flange nuts.</strong> Each pane remains unpierced. Two 24 mm GS-263 risers on GS-262 carry the 4 mm pads at ±140 mm. The glass runs from +76 to +760 above tile.</p>
 <p><strong>Why this grid.</strong> The <a href="https://www.schott.com/en-us/products/robax">glass mounting guidance</a> calls for distributed support and room for the steel and glass to move differently. The stops set the clamping distance. The frame has to spread the load along both 18 mm cushions between stops. Leave 12 mm from every outer edge to the stud line so the Ø18 flange has 3 mm of cold margin. Share the four corners between rails. Three spans of 143 mm across and five of 141.6 mm vertically give nearly equal support spacing. Each end has two dedicated studs between the two on the posts.</p>
-<p><strong>Bending comparison.</strong> The plate calculation applies the same uniform pressure over the gasket footprint in every trial. The selected layout reduces mean deflection over that area by 19.6%, peak deflection there by 12.1% and the largest absolute support reaction by 8.0% relative to the staggered layout. With 14 studs moved to the corners the peak deflection is slightly lower but the 177 mm side spans increase average flex and peak reaction. Adding a seventh row costs 14 more sets across the stove for little further change in peak reaction.</p>
+<p><strong>Bending comparison.</strong> The plate calculation applies the same uniform pressure over the gasket footprint in every trial. The selected layout reduces mean deflection over that area by 19.8%, peak deflection there by 12.4% and the largest absolute support reaction by 7.8% relative to the staggered layout. With 14 studs moved to the corners the peak deflection is slightly lower but the 177 mm side spans increase average flex and peak reaction. Adding a seventh row costs 14 more sets across the stove for little further change in peak reaction.</p>
 <p>The model uses <a href="https://link.springer.com/article/10.1186/s40323-020-00164-3">bicubic Hermite plate elements</a> on the flat steel around the window. It assumes uniform thickness, Poisson ratio 0.30, free edges and point restraints in the normal direction with free rotation. The comparison excludes hole details, preload, heat, glass, seal stiffness and flexibility of the welded seats. The corner reactions have the opposite sign to the inner reactions. Check that the nut and shoulder maintain contact under load. Measure the pressure map and bow on a full bay before releasing the design.</p>
 <p><a href="glazing-detail.svg"><img src="glazing-detail.svg" alt="Frame and common M6 stack with a recessed stop"></a></p>
 <p><a href="glazing-head.svg"><img src="glazing-head.svg" alt="Section through an upper fixing and the airwash lip"></a></p>
 <p><strong>Below the deck.</strong> The frame ends at the underside of GS-301. Weld the upper pair to the room face of the 3 mm GS-259 strip. The stud bases stay outside the air channel. The narrow part of each stop clears the glass by 6.5 mm vertically. Check the strip for weld distortion, pull under preload and loss of seal pressure when hot.</p>
-<p><strong>Sightline.</strong> The 356.8 × 602 mm opening runs from +105 to +707, level with the bottom of GS-320. Both seals follow the taller 626 mm opening behind the frame so the glass forms the outer wall of the airwash slot. Check the view at oblique angles on a full bay.</p>
+<p><strong>Sightline.</strong> The 62 mm top rail gives a 356.8 × 617 mm frame opening from +105 to +722. The airwash lip sits 10 mm lower at +712. It can be visible straight on. Check the view from both benches. Both seals follow the 626 mm opening behind the frame. The glass forms the outer wall of the airwash slot.</p>
 <div class="scroll"><table>
 <thead>
 <tr>
@@ -106,7 +106,8 @@
 <p>The <a href="../?house=outside">flue outlet</a> is <strong>10.20 m above the ground floor</strong>, 3.03 m above the highest modelled roof trim. Effective height from the firebox ceiling is 6.816 m. GS-403 is a 5250 mm upper tube cut from one stock length. The insulated sleeve extends 2399 mm above the jacket cap. Check restraint of the exposed stack under wind load and allow the flue to expand through its guides.</p>
 <p>The <a href="../?house=workshop&amp;focus=cowl">GS-406 rain cowl</a> has a Ø380 mm hood and a 110 mm minimum gap. The projected opening at the bore is 662 cm² after deducting the stays, or 2.12 times the flue area. This geometric estimate excludes any screen or fouling. Confirm loss, wind response, retention, weather protection and sweeping access with the flue supplier.</p>
 <p>The pressure model uses a fixed loss coefficient of 2.35 including exit and cowl, plus 0.033 times pipe length divided by bore. The fixed term preserves the earlier short-stack estimate. The friction factor and open cap proportions follow <a href="https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch35/S24_Ch35_si.aspx">ASHRAE’s chimney guidance</a>. Verify actual temperatures and terminal losses. With equal flue and outdoor temperatures there is no thermal draught.</p>
-<p>Each 74.9 × 40 mm entry supplies two 25 × 72 mm outlets into adjacent 33 × 75 mm clear channels. The glass forms one side of the slit. The 6 mm centre gap widens to 8.5 mm over each outer quarter. The seal strip ends 24 mm above the lip, with a 1.5 mm inlet bevel.</p>
+<p>Each 74.9 × 40 mm entry supplies two 27 × 67 mm outlets into adjacent 33 × 70 mm clear channels. The glass forms one side of the slit. The 6 mm centre gap widens to 8.5 mm over each outer quarter. The seal strip ends 19 mm above the lip, with a 1.5 mm inlet bevel.</p>
+<p><strong>Outlet fit.</strong> The 42 mm posts retain 8 mm to the rear fold. Each cut starts 7 mm from the room face, leaving 4 mm behind the cover. Keep the R3 roots and 3 mm above the lip clear of weld. Verify the remaining steel, seal continuity and hot distortion on a trial bay.</p>
 <p>The <a href="../?engineering=draught">interactive balance</a> estimates pressure losses using flow areas and assumed coefficients. It cannot establish whether the air wash stays against the full pane at high fire. Test the lower pane, corners, off-centre fuel, draught and spillage before relying on this design.</p>
 <h3 id="fresh-air-and-occupancy-control">Fresh air and occupancy control</h3>
 <p><a href="../?engineering=draught&amp;view=fan">Maintenance-room dial</a> · <a href="../?house=workshop&amp;focus=supply">Roof duct and jacket</a> · <a href="../?engineering=draught">Interactive pressure balance</a> · Calculation</p>
@@ -293,8 +294,8 @@
 <td align="right">302.0</td>
 <td align="right">+4.56</td>
 <td align="right">30.63</td>
-<td align="right">5.35</td>
-<td align="right">+29.84</td>
+<td align="right">5.34</td>
+<td align="right">+29.85</td>
 </tr>
 <tr>
 <td><a href="../?engineering=draught&amp;case=9&amp;fan=full">Warm + 10 Pa at cowl</a></td>
@@ -302,8 +303,8 @@
 <td align="right">302.0</td>
 <td align="right">+4.56</td>
 <td align="right">30.63</td>
-<td align="right">15.35</td>
-<td align="right">+19.84</td>
+<td align="right">15.34</td>
+<td align="right">+19.85</td>
 </tr>
 <tr>
 <td><a href="../?engineering=draught&amp;case=10&amp;fan=full">High demand</a></td>
@@ -311,8 +312,8 @@
 <td align="right">303.0</td>
 <td align="right">+3.44</td>
 <td align="right">35.40</td>
-<td align="right">15.07</td>
-<td align="right">+23.76</td>
+<td align="right">15.05</td>
+<td align="right">+23.78</td>
 </tr>
 <tr>
 <td><a href="../?engineering=draught&amp;case=11&amp;fan=full">High + 10 Pa at cowl</a></td>
@@ -320,8 +321,8 @@
 <td align="right">303.0</td>
 <td align="right">+3.44</td>
 <td align="right">35.40</td>
-<td align="right">25.07</td>
-<td align="right">+13.76</td>
+<td align="right">25.05</td>
+<td align="right">+13.78</td>
 </tr>
 <tr>
 <td><a href="../?engineering=draught&amp;case=12&amp;fan=full">Cold + triple silencer loss</a></td>
@@ -330,12 +331,12 @@
 <td align="right">+5.36</td>
 <td align="right">0.00</td>
 <td align="right">1.17</td>
-<td align="right">+4.19</td>
+<td align="right">+4.20</td>
 </tr>
 </tbody></table></div>
 <p><strong>How to read the numbers.</strong> The calculation intersects the approximate <a href="https://docs.planning.org.uk/20250402/53/_GRNW_DCAPR_123632/qs1flepkx8abil7x.pdf#page=4">Systemair K 150 EC fan curve</a> with the installed resistance at a fixed speed. All occupied marks are calibrated with a warm jacket, closed door, clean filter and no stove draw. At fixed speed the predicted supply changes with the stove and filter condition. Speed percentages are estimates, not controller voltages. Warm cases assume 2 Pa of opposing jacket buoyancy and air volume increases of 15% and 30% in the two passages. Room and fan flows are referenced to 20 °C with air density 1.2 kg/m³.</p>
 <p>At cold start the fan develops 52.46 Pa. The eaves louvre uses 2.82 Pa, filter 17.81 Pa, entry and transition 14.06 Pa, flexible joints 2.81 Pa, silencer 2.31 Pa, damper and straight duct 1.82 Pa and jacket 5.32 Pa. Only the remaining room pressure contributes to draught. Supply equals post flow plus extraction and net relief. Margin equals thermal stack head plus room pressure less post, baffle, pipe and adverse terminal pressure losses. An imposed cowl pressure is a separate disturbance from a room extract.</p>
-<p>The two flexible joints together assume a loss coefficient of 0.2 at the fan spigot. Allow 1 Pa at 200 m³/h for the silencer, scaling with flow squared. Tripling that allowance at the same fan speed gives 299.8 m³/h and a +4.19 Pa cold margin. Measure these losses before setting the dial.</p>
+<p>The two flexible joints together assume a loss coefficient of 0.2 at the fan spigot. Allow 1 Pa at 200 m³/h for the silencer, scaling with flow squared. Tripling that allowance at the same fan speed gives 299.8 m³/h and a +4.20 Pa cold margin. Measure these losses before setting the dial.</p>
 <p><strong>Before relying on a start.</strong> The test points impose flow. They cannot predict starting time, igniter performance, reverse flow, CO or smoke containment. Check filter loading, actual fan and relief flows, blocked or open paths, room and flue pressures, and the effect of gusts and simultaneous extraction. Commission the dial using measured airflow and CO₂. Have a qualified combustion specialist verify cold-start draught, spillage, jacket isolation and fan or power failure behaviour before firing. Check draught protection for the proposed burner. No safety interlock is implemented by this viewer.</p>
 <h2 id="hearth-lift-and-upper-stop">Hearth lift and upper stop</h2>
 <p><a href="../?house=workshop&amp;focus=stop">Replay the upper stop</a> · <a href="../?house=workshop&amp;focus=lift">Whole lift</a> · <a href="hearth-lift.html">Hearth lift study</a></p>
@@ -353,7 +354,7 @@
 <p>The <a href="../?house=staff">cylinders against the service wall</a> and <a href="../?house=workshop&amp;focus=gasline">supply line</a> reserve space only. See the <a href="attended-burner.html">burner brief</a> for the limits and required assessment. Unspecified purchased component masses are excluded.</p>
 <h3 id="service-access">Service access</h3>
 <p><strong><a href="baffle-hooks.svg">Sliding baffle assembly</a></strong> weighs 12.8 kg including the ribs, hooks and loose tiles. GS-309 has a continuous 2 mm 310S floor with seven upturned edges. Three 3 × 14 mm 310S strips stand on edge in a Y. GS-334, GS-335 and GS-336 measure 377.6, 369.2, 395.5 mm respectively. Join the three inner ends and weld the ribs to the tray. Each GS-308 foot bears directly on a rib. Qualify the hook joints, centre weld and welding sequence on a trial assembly before manufacture.</p>
-<p><strong>Cold height.</strong> Measure down from the underside of GS-301. Set the tile tops at <strong>55 mm</strong>, the steel seat at 70 mm and the fire face at 72 mm. This leaves the fire face 5 mm above the GS-320 lip and the stepped foot 5 mm below the crossbar at full release lift. The height study balances cold clearances. Confirm hot shape, draught, glass wash and heat distribution by testing.</p>
+<p><strong>Cold height.</strong> Measure down from the underside of GS-301. Set the tile tops at <strong>55 mm</strong>, the steel seat at 70 mm and the fire face at 72 mm. The GS-320 lip is 72 mm below the deck. The stepped foot clears the crossbar by 5 mm at full release lift. The height study compares cold clearances. Confirm hot shape, draught, glass wash and heat distribution by testing.</p>
 <p>GS-331 through GS-333 rest loose on the steel floor with 3.5 mm nominal clearance either side of each rib before welding. The folded rim limits sideways movement. Each 8 mm GS-308 hook can slide along the radial bar of its GS-307 loop with 10 mm of nominal room on each side.</p>
 <p><strong>Cold removal.</strong> With the hearth raised and secured, remove the pane nearest GS-324 for access. Support the complete tray level on a service cradle. Raise the handle 4 mm, slide it 25 mm away from the hook and lower it into the parked position. Lift the tray 11 mm and turn it 4.57° opposite the hook noses. Lower it 19 mm below the seated position before realigning its flats with the pot. Transfer it onto the empty charge cage, clear the cradle, lower to the service stop and withdraw through the open ash door GS-551.</p>
 <p><strong>Refitting.</strong> On the bench, lift each tile straight out. Seat all three flat and keep the tray level during handling. On reassembly, confirm all three hooks have seated, return the catch and verify it blocks lifting before removing support. The catch carries no service load. Validate the cradle, cold access, welds, clearances under load, tile stability and hot movement before use. Check whether cracked pieces could shift into the flue path. The nominal draught estimate omits local obstructions at the loops and catch. Check spillage, draught and CO on the assembled stove.</p>
