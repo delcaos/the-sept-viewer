@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1380 1410" width="1380" height="1410" role="img" aria-labelledby="title">
+  <title id="title">Three sliding hooks for the insulated baffle</title>
+  <defs>
+    <style>
+      text{font:18px Helvetica,Arial,sans-serif;fill:#183c42}
+      .title{font-size:36px;font-weight:bold}.sub{font-size:22px;font-weight:bold}
+      .tag{font-weight:bold;letter-spacing:1.6px;font-size:15px;fill:#48686c}
+      .bold{font-weight:bold}.small{font-size:16px;fill:#456469}
+      .metal,.orange,.tile,.floor,.handle{stroke:#183c42;stroke-width:1.5;vector-effect:non-scaling-stroke}
+      .metal{fill:#416774}.orange{fill:#df7740}.tile{fill:#f2d6a2}.floor{fill:#d49a78}.handle{fill:#69c1b4}.rib{fill:#00786e;stroke:#075b55;stroke-width:.8;vector-effect:non-scaling-stroke}
+      .rule{stroke:#b4c9c6;stroke-width:1.6;fill:none}.dim{stroke:#264b52;fill:none;stroke-width:1.5}
+    </style>
+    <marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#264b52"/></marker>
+  </defs>
+  <rect width="1380" height="1410" fill="#fcfbf5"/>
+  <text x="38" y="40" class="tag">THE SEPT    /    STOVE    /    GS-309</text>
+  <text x="1340" y="40" text-anchor="end" class="tag">COLD FIT STUDY    ·    DIMENSIONS IN MM</text>
+  <text x="38" y="89" class="title">Ribbed baffle with sliding hooks</text>
+  <text x="1340" y="85" text-anchor="end" class="sub">12.8 kg removable assembly</text>
+  <path class="rule" d="M38 113H1342M628 141V978M661 617H1342M38 774H590M38 991H1342"/>
+  <text class="sub" x="38" y="157">01   Tray from above</text>
+  <text class="small" x="38" y="187">Three hooks at 120° on a Ø602 circle. Deck hidden.</text>
+  <g transform="translate(313 481) scale(.637)">
+    <polygon class="floor" points="381,183.48 94.099,412.276 -263.66,330.619 -422.878,0 -263.66,-330.619 94.099,-412.276 381,-183.48"/><polygon class="tile" points="-5,2.887 -5,291 -20,291 -20,311 -5,311 -5,377.348 -255.356,320.206 -409.559,0 -322.635,-180.5 -271.834,-151.17 -279.334,-138.179 -262.013,-128.179 -254.513,-141.17"/><polygon class="tile" points="0,-5.774 -249.513,-149.83 -242.013,-162.821 -259.334,-172.821 -266.834,-159.83 -318.284,-189.535 -255.356,-320.206 91.135,-399.291 339.095,-201.55 266.834,-159.83 259.334,-172.821 242.013,-162.821 249.513,-149.83"/><polygon class="tile" points="5,2.887 254.513,-141.17 262.013,-128.179 279.334,-138.179 271.834,-151.17 347.493,-194.852 369,-177.701 369,177.701 91.135,399.291 5,379.631 5,311 20,311 20,291 5,291"/>
+    <circle r="301" fill="none" stroke="#8f784f" stroke-width="2" stroke-dasharray="8 7"/>
+    <g transform="rotate(90)">
+      <polygon class="rib" points="0.866,-1.5 378.49,-1.5 378.49,1.5 0.866,1.5"/>
+      <g transform="translate(301 0)">
+      <polygon class="orange" points="-4,-15 4,-15 4,15 -4,15"/>
+      <path d="M0 25V61M-6 52L0 62L6 52" stroke="#934020" fill="none" stroke-width="3"/>
+    </g></g><g transform="rotate(209.99999999999997)">
+      <polygon class="rib" points="0.866,-1.5 370.035,-1.5 370.035,1.5 0.866,1.5"/>
+      <g transform="translate(301 0)">
+      <polygon class="orange" points="-4,-15 4,-15 4,15 -4,15"/>
+      <path d="M0 25V61M-6 52L0 62L6 52" stroke="#934020" fill="none" stroke-width="3"/>
+    </g></g><g transform="rotate(329.99999999999994)">
+      <polygon class="rib" points="0.866,-1.5 396.402,-1.5 396.402,1.5 0.866,1.5"/>
+      <g transform="translate(301 0)">
+      <polygon class="orange" points="-4,-15 4,-15 4,15 -4,15"/>
+      <path d="M0 25V61M-6 52L0 62L6 52" stroke="#934020" fill="none" stroke-width="3"/>
+    </g></g>
+  </g>
+  <text x="186.56029104747194" y="561" text-anchor="middle" class="bold">GS-331</text><text x="313" y="342" text-anchor="middle" class="bold">GS-332</text><text x="439.4397089525281" y="560.9999999999999" text-anchor="middle" class="bold">GS-333</text>
+  <text x="358" y="601" class="small" text-anchor="middle">GS-334</text><text x="209.07695154586736" y="397.00000000000006" class="small" text-anchor="middle">GS-335</text><text x="416.92304845413264" y="396.99999999999994" class="small" text-anchor="middle">GS-336</text>
+  <text class="sub" x="665" y="157">02   Seated and clear of the crossbar</text>
+  <text x="666" y="186" class="small">Each stepped hook foot sits directly on the green rib.</text>
+  <g transform="translate(829 239) scale(4)">
+      <polygon class="metal" points="-35,-8 35,-8 35,0 -35,0"/>
+      <polygon class="metal" points="-4,26 4,26 4,34 -4,34"/>
+      <g transform="translate(0 0)"><polygon class="orange" points="-15,56 5,56 5,50 -7,50 -7,26 7,26 7,34 15,34 15,18 -15,18"/>
+        <polygon class="rib" points="-1.5,56 1.5,56 1.5,70 -1.5,70"/>
+        <polygon class="orange" points="-35,70 35,70 35,72 -35,72"/>
+        <polygon class="tile" points="-35,55 -20,55 -20,70 -35,70"/><polygon class="tile" points="20,55 35,55 35,70 20,70"/>
+      </g></g><g transform="translate(1214 239) scale(4)">
+      <polygon class="metal" points="-42,-8 28,-8 28,0 -42,0"/>
+      <polygon class="metal" points="-4,26 4,26 4,34 -4,34"/>
+      <g transform="translate(-24 -11)"><polygon class="orange" points="-15,56 5,56 5,50 -7,50 -7,26 7,26 7,34 15,34 15,18 -15,18"/>
+        <polygon class="rib" points="-1.5,56 1.5,56 1.5,70 -1.5,70"/>
+        <polygon class="orange" points="-18,70 52,70 52,72 -18,72"/>
+        <polygon class="tile" points="20,55 52,55 52,70 20,70"/>
+      </g></g>
+  <path class="dim" d="M722 241v216" marker-start="url(#a)" marker-end="url(#a)"/>
+      <rect x="701" y="335" width="42" height="28" fill="#fcfbf5"/>
+      <text x="722" y="355" text-anchor="middle" class="bold">55</text>
+  <path class="dim" d="M1260 332V275H1190" marker-end="url(#a)"/>
+  <text x="1273" y="300" class="bold">11</text>
+  <text class="bold" x="826" y="566" text-anchor="middle">Seated on GS-307</text>
+  <text class="bold" x="1188" y="566" text-anchor="middle">Lift and turn 4.57°</text>
+  <text class="small" x="666" y="598">Lifted clearances are 7 above the crown, 3 under the nose and 5 above the foot.</text>
+  <text class="sub" x="665" y="659">03   Captive catch at the first hook</text>
+  <g transform="translate(800 717) scale(5)">
+    <polygon class="metal" points="-25,-8 94,-8 94,0 -25,0"/>
+    <polygon class="orange" points="-5,16 1,16 1,14 16,14 16,17 30,17 30,14 36,14 36,17 55,17 55,14 61,14 61,17 76,17 76,8 1,8 1,5 -5,5"/>
+    <polygon class="metal" points="31,0 35,0 35,20 31,20"/><polygon class="metal" points="56,0 60,0 60,20 56,20"/>
+    <polygon class="handle" points="76,8 80,8 80,32 76,32"/>
+    <polygon class="metal" points="-4,26 4,26 4,34 -4,34"/>
+    <polygon class="orange" points="-15,36 -15,18 15,18 15,34 7,34 7,26 -7,26 -7,36"/>
+  </g>
+  <text x="913" y="858" class="small">GS-315 rests in both guides.</text>
+  <path d="M1241 857V822H1324" class="dim" marker-end="url(#a)"/>
+  <text x="665" y="934" class="bold">Raise the handle 4, slide 25 away from the hook and lower to park.</text>
+  <text x="665" y="965">Support the cold tray first. Verify all three seats before relocking.</text>
+  <text x="38" y="821" class="sub">04   Rib and tray dimensions</text>
+  <text x="38" y="862">GS-309    2 mm 310S floor, seven 17 mm outside folds</text>
+  <text x="38" y="896">GS-334–336    3 × 14 upright ribs, joined at the centre</text>
+  <text x="38" y="930">Cut lengths in order    377.6  /  369.2  /  395.5 mm</text>
+  <text x="38" y="964">GS-331–333    15 mm tiles, 3.5 mm clear of each rib</text>
+  <text x="38" y="1032" class="sub">05   Baffle height from the underside of GS-301</text>
+  <text x="1340" y="1032" class="small" text-anchor="end">Cold section through a flat, between the hooks</text>
+  <g transform="translate(42 1127) scale(2)">
+    <polygon class="metal" points="97.6,-8 466,-8 466,0 97.6,0"/>
+    <polygon class="metal" points="99.6,-31 101.6,-31 101.6,-8 99.6,-8"/>
+    <polygon class="tile" points="0,55 369,55 369,70 0,70"/>
+    <polygon class="orange" points="0,70 379,70 379,55 381,55 381,72 0,72"/>
+    <polygon class="metal" points="428,0 430,0 430,75 462.5,75 464,77 428,77"/>
+    <polygon class="handle" points="470,24 475,24 475,100 470,100"/>
+  </g>
+  <path class="rule" stroke-dasharray="6 5" d="M42 1067V1306M38 1350H1342"/>
+  <text class="small" x="59" y="1083">Flue axis</text>
+  <text class="bold" x="395" y="1094">GS-301   Stone deck</text>
+  <text class="small" x="922" y="1094" text-anchor="end">GS-320   Airwash</text>
+  <path class="dim" d="M353 1129v106" marker-start="url(#a)" marker-end="url(#a)"/>
+      <rect x="332" y="1168" width="42" height="28" fill="#fcfbf5"/>
+      <text x="353" y="1188" text-anchor="middle" class="bold">55</text>
+  <g stroke="#b35526" stroke-width="3" fill="none" marker-end="url(#a)">
+    <path d="M665 1315H800Q852 1315 852 1259V1237Q852 1182 790 1182H419"/>
+    <path d="M291 1182H240Q171 1182 171 1110V1076"/>
+  </g>
+  <text x="579" y="1166" text-anchor="middle" class="small">Gas path to flue</text>
+  <text x="87" y="1258" class="bold">Vermiculite</text>
+  <text x="60" y="1320">Fire face   ·   1104 mm above the raised grate</text>
+  <text class="tag" x="1030" y="1094">DEPTH BELOW DECK</text>
+  <text x="1030" y="1139">Tile top</text>
+    <text x="1338" y="1139" class="bold" text-anchor="end">55 mm</text><text x="1030" y="1180">Steel seat</text>
+    <text x="1338" y="1180" class="bold" text-anchor="end">70 mm</text><text x="1030" y="1221">Fire face</text>
+    <text x="1338" y="1221" class="bold" text-anchor="end">72 mm</text><text x="1030" y="1262">Airwash lip</text>
+    <text x="1338" y="1262" class="bold" text-anchor="end">77 mm</text>
+  <text x="1030" y="1320" class="bold">Fire face 5 mm above the lip</text>
+  <text x="38" y="1386" class="small">Plan arrows show hook nose direction. Turn the opposite way for removal. Verify welds, retention, hot movement, draught and emissions before use.</text>
+</svg>
