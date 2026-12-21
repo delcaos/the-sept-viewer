@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="838" viewBox="0 0 1320 838">
+<title>Pressure frame hole coordinates and bending comparison</title>
+<rect x="0" y="0" width="1320" height="838" fill="#fbfaf6" rx="0" />
+<text x="40" y="42" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#08776f" text-anchor="start">GS-230    /    GLAZING    /    ROOM FACE</text>
+<text x="38" y="94" font-family="Georgia,serif" font-size="41" font-weight="400" fill="#173844" text-anchor="start">One grid around the glass</text>
+<text x="1280" y="86" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#536e77" text-anchor="end">SEVEN IDENTICAL FRAMES    /    COLD DIMENSIONS IN mm</text>
+<path d="M40 116H1280M509 137V767M40 781H1280" fill="none" stroke="#bacbc8" stroke-width="1.4" stroke-dasharray="none"/>
+<rect x="69.86" y="187.68" width="344.28" height="556.32" fill="#34515e" rx="4.5600000000000005" />
+<rect x="106.41" y="246.2" width="271.19" height="457.52" fill="#fbfaf6" rx="0" />
+<path d="M78.98 167V190.8" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="78.98" y="157" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">12</text>
+<path d="M187.66 167V190.8" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="187.66" y="157" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">155</text>
+<path d="M296.34 167V190.8" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="296.34" y="157" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">298</text>
+<path d="M405.02 167V190.8" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="405.02" y="157" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">441</text>
+<path d="M412.02 734.88H432" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="440" y="739.88" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">12</text>
+<path d="M412.02 627.26H432" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="440" y="632.26" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">153.6</text>
+<path d="M412.02 519.65H432" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="440" y="524.65" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">295.2</text>
+<path d="M412.02 412.03H432" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="440" y="417.03" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">436.8</text>
+<path d="M412.02 304.42H432" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="440" y="309.42" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">578.4</text>
+<path d="M412.02 196.8H432" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="440" y="201.8" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">720</text>
+<rect x="400.84" y="730.7" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="74.8" y="730.7" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="400.84" y="623.08" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="74.8" y="623.08" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="397.02" y="511.65" width="16" height="16" fill="none" rx="8" stroke="#f1ae4c" stroke-width="1.6"/>
+<polygon fill="#f1ae4c" points="406.54,522.31 407.56,522.11 408.42,521.53 409,520.67 409.2,519.65 409,518.63 408.42,517.77 407.56,517.19 406.54,516.99 403.5,516.99 402.48,517.19 401.62,517.77 401.04,518.63 400.84,519.65 401.04,520.67 401.62,521.53 402.48,522.11 403.5,522.31"/>
+<rect x="70.98" y="511.65" width="16" height="16" fill="none" rx="8" stroke="#f1ae4c" stroke-width="1.6"/>
+<polygon fill="#f1ae4c" points="80.5,522.31 81.52,522.11 82.38,521.53 82.96,520.67 83.16,519.65 82.96,518.63 82.38,517.77 81.52,517.19 80.5,516.99 77.46,516.99 76.44,517.19 75.58,517.77 75,518.63 74.8,519.65 75,520.67 75.58,521.53 76.44,522.11 77.46,522.31"/>
+<rect x="400.84" y="407.85" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="74.8" y="407.85" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="400.84" y="300.24" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="74.8" y="300.24" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="400.84" y="192.62" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="74.8" y="192.62" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="292.16" y="730.7" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="179.66" y="726.88" width="16" height="16" fill="none" rx="8" stroke="#f1ae4c" stroke-width="1.6"/>
+<polygon fill="#f1ae4c" points="190.32,733.36 190.12,732.34 189.54,731.48 188.68,730.9 187.66,730.7 186.64,730.9 185.78,731.48 185.2,732.34 185,733.36 185,736.4 185.2,737.42 185.78,738.28 186.64,738.86 187.66,739.06 188.68,738.86 189.54,738.28 190.12,737.42 190.32,736.4"/>
+<rect x="292.16" y="192.62" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<rect x="183.48" y="192.62" width="8.36" height="8.36" fill="#fbfaf6" rx="4.18" />
+<text x="242" y="316" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#08776f" text-anchor="middle">STEEL BLANK</text>
+<text x="242" y="350" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#173844" text-anchor="middle">453 × 732 × 3</text>
+<text x="242" y="400" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#173844" text-anchor="middle">143 across</text>
+<text x="242" y="430" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#173844" text-anchor="middle">141.6 down</text>
+<text x="242" y="467" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="middle">12 from each outer edge</text>
+<text x="242" y="548" font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#173844" text-anchor="middle">16 studs per frame</text>
+<text x="242" y="577" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">112 total</text>
+<text x="242" y="646" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#9f490c" text-anchor="middle">Gold marks the three slots</text>
+<text x="540" y="157" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#173844" text-anchor="start">How the four patterns compare</text>
+<rect x="991" y="179" width="130" height="350" fill="#def0eb" rx="7" />
+<rect x="718.7" y="219.6" width="90.6" height="146.4" fill="#536e77" rx="1.2000000000000002" />
+<rect x="728.32" y="235" width="71.37" height="120.4" fill="#fbfaf6" rx="0" />
+<rect x="719.02" y="349.1" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="804.78" y="349.1" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="719.02" y="319.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="804.78" y="319.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="719.02" y="290.7" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="804.78" y="290.7" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="719.02" y="261.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="804.78" y="261.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="719.02" y="232.3" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="804.78" y="232.3" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="746.9" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="776.9" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="746.9" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="776.9" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<text x="764" y="203" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">Previous</text>
+<text x="764" y="396" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">14 studs</text>
+<rect x="864.7" y="219.6" width="90.6" height="146.4" fill="#536e77" rx="1.2000000000000002" />
+<rect x="874.32" y="235" width="71.37" height="120.4" fill="#fbfaf6" rx="0" />
+<rect x="865" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="950.8" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="865" y="326.1" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="950.8" y="326.1" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="865" y="290.7" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="950.8" y="290.7" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="865" y="255.3" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="950.8" y="255.3" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="865" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="950.8" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="893.6" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="922.2" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="893.6" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="922.2" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<text x="910" y="203" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">5 rows</text>
+<text x="910" y="396" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">14 studs</text>
+<rect x="1010.7" y="219.6" width="90.6" height="146.4" fill="#08776f" rx="1.2000000000000002" />
+<rect x="1020.32" y="235" width="71.37" height="120.4" fill="#fbfaf6" rx="0" />
+<rect x="1096.8" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1011" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1096.8" y="333.18" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1011" y="333.18" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1096.8" y="304.86" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1011" y="304.86" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1096.8" y="276.54" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1011" y="276.54" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1096.8" y="248.22" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1011" y="248.22" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1096.8" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1011" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1068.2" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1039.6" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1068.2" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1039.6" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<text x="1056" y="203" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#08776f" text-anchor="middle">6 rows</text>
+<text x="1056" y="396" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">16 studs</text>
+<rect x="1156.7" y="219.6" width="90.6" height="146.4" fill="#536e77" rx="1.2000000000000002" />
+<rect x="1166.32" y="235" width="71.37" height="120.4" fill="#fbfaf6" rx="0" />
+<rect x="1157" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1157" y="337.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="337.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1157" y="314.3" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="314.3" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1157" y="290.7" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="290.7" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1157" y="267.1" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="267.1" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1157" y="243.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="243.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1157" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1242.8" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1185.6" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1214.2" y="361.5" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1185.6" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<rect x="1214.2" y="219.9" width="4.2" height="4.2" fill="#fbfaf6" rx="2.1" />
+<text x="1202" y="203" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">7 rows</text>
+<text x="1202" y="396" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">18 studs</text>
+<text x="540" y="438" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#173844" text-anchor="start">Mean flex</text>
+<text x="764" y="438" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">100.0</text>
+<text x="910" y="438" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">89.7</text>
+<text x="1056" y="438" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#08776f" text-anchor="middle">80.4</text>
+<text x="1202" y="438" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">76.6</text>
+<text x="540" y="472" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#173844" text-anchor="start">Peak flex</text>
+<text x="764" y="472" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">100.0</text>
+<text x="910" y="472" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">85.4</text>
+<text x="1056" y="472" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#08776f" text-anchor="middle">87.9</text>
+<text x="1202" y="472" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">85.1</text>
+<text x="540" y="506" font-family="Arial,sans-serif" font-size="17" font-weight="600" fill="#173844" text-anchor="start">Peak reaction</text>
+<text x="764" y="506" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">100.0</text>
+<text x="910" y="506" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">105.5</text>
+<text x="1056" y="506" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#08776f" text-anchor="middle">92.0</text>
+<text x="1202" y="506" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="middle">92.0</text>
+<text x="540" y="556" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">Previous layout = 100. Lower values mean less flex or lower peak load.</text>
+<text x="540" y="581" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">A plate calculation for comparison only. Check actual clamp loads on a sample.</text>
+<path d="M540 603H1280" fill="none" stroke="#bacbc8" stroke-width="1.4" stroke-dasharray="none"/>
+<text x="540" y="638" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#173844" text-anchor="start">Location and expansion</text>
+<rect x="545" y="663" width="22" height="14" fill="#f1ae4c" rx="7" />
+<text x="583" y="675" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">7 × 11</text>
+<text x="670" y="675" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#173844" text-anchor="start">Two horizontal slots set the height and keep the frame level.</text>
+<rect x="549" y="697" width="14" height="22" fill="#f1ae4c" rx="7" />
+<text x="583" y="713" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">7 × 11</text>
+<text x="670" y="713" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#173844" text-anchor="start">One vertical slot at the lower left locates the frame sideways.</text>
+<rect x="545" y="735" width="22" height="22" fill="#34515e" rx="11" />
+<text x="583" y="751" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="start">Ø11</text>
+<text x="670" y="751" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#173844" text-anchor="start">Thirteen round holes allow movement in both directions.</text>
+<text x="40" y="814" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#536e77" text-anchor="start">Set out from the lower left of the blank. The wider rail goes at the top. Centre all three slots in the jig.</text>
+<text x="1280" y="814" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#536e77" text-anchor="end">CONCEPT    /    NTS</text>
+</svg>

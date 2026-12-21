@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<title>The Sept · Chimney levels and removable rain cowl</title>
+<defs>
+  <marker id="flow" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#007b80"/></marker>
+  <style>
+    text{font:18px Arial,sans-serif;fill:#263f48}
+    .title{font:bold 32px Georgia,serif}.caption{font:bold 15px Arial,sans-serif;letter-spacing:2px;fill:#007b80}
+    .value{font-weight:bold}.note{font-size:16px}.rule{fill:none;stroke:#91a4a7;stroke-width:1.4}
+    .dim{fill:none;stroke:#263f48;stroke-width:1.5}.air{fill:none;stroke:#007b80;stroke-width:5;marker-end:url(#flow)}
+  </style>
+</defs>
+<rect width="1200" height="700" fill="#fbf9f3"/>
+<text class="title" x="44" y="54">Chimney and rain cowl</text>
+<text x="1156" y="49" text-anchor="end" class="caption">THE SEPT  /  CONCEPT SECTION</text>
+<path d="M44 76H1156M496 98V630M44 648H1156" class="rule"/>
+<text class="caption" x="44" y="113">01  /  GROUND FLOOR DATUM</text>
+<rect x="112.625" y="269.75" width="24.750" height="114.75" fill="#b4c5c8"/>
+<rect x="117.125" y="161.73" width="15.750" height="107.95" fill="#c88236"/>
+<rect x="120.428" y="155" width="9.144" height="306.36" fill="#263f48"/>
+<path d="M121 155v-6M129 155v-6" stroke="#955826"/>
+<path d="M115 150.05L125 147.21L135 150.05Z" fill="#955826"/>
+<path d="M44 327.49L112 291.49M138 291.49L180 313.49" class="dim"/>
+<path d="M101 497V461.72H149V497Z" fill="#d7e9e7" stroke="#263f48" stroke-width="2"/>
+<path d="M45 497H179M45 614H179" class="dim"/>
+<g transform="translate(0 155)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">10.200 m</text><text x="312" y="6">Flue outlet</text></g>
+<g transform="translate(0 291.49)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">7.167 m</text><text x="312" y="6">Roof trim</text></g>
+<g transform="translate(0 384.5)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">5.100 m</text><text x="312" y="6">Sauna ceiling</text></g>
+<g transform="translate(0 461.72)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">3.384 m</text><text x="312" y="6">Firebox ceiling</text></g>
+<g transform="translate(0 497)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">2.600 m</text><text x="312" y="6">Sauna floor</text></g>
+<g transform="translate(0 614)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">0.000 m</text><text x="312" y="6">Ground floor</text></g>
+<path d="M65 155H108M65 291.49H108M70 155V291.49" class="dim"/>
+<text class="value" text-anchor="middle" transform="translate(59 223.25) rotate(-90)">3.033 m</text>
+<text class="caption" x="535" y="113">02  /  GS-406   ·   SECTION BETWEEN STAYS</text>
+<g transform="translate(827 403)">
+  <path d="M-190 -122V-230M190 -122V-230" class="rule"/>
+  <path d="M-190 -221H190" class="dim"/>
+  <text class="value" text-anchor="middle" y="-232">Ø380 mm hood</text>
+  <path d="M-190 -110L0 -173.1398486143742L190 -110" fill="none" stroke="#955826" stroke-width="6"/>
+  <path d="M-101.6 0H-99.6V114H-101.6ZM101.6 0H99.6V114H101.6Z" fill="#263f48" stroke="#263f48" stroke-width="2"/>
+  <path d="M-105.6 0V50M105.6 0V50" stroke="#955826" stroke-width="6"/>
+  <path d="M-101.6 0H101.6" class="rule" stroke-dasharray="6 6"/>
+  <path class="air" d="M-32 45V-8Q-32 -55 -88 -55H-203"/>
+  <path class="air" d="M32 45V-8Q32 -55 88 -55H203"/>
+  <path d="M199 -110H251M114.6 0H251" class="rule"/>
+  <path d="M243 -110V0" class="dim"/>
+  <text x="257" y="-60" class="value">110 mm</text><text x="257" y="-37">clear</text>
+  <path d="M-244 0H-115.6M-244 50H-115.6" class="rule"/>
+  <path d="M-235 0V50" class="dim"/>
+  <text x="-219" y="20" class="note">50 mm</text><text x="-219" y="40" class="note">collar lap</text>
+  <path d="M-99.6 94H99.6" class="dim"/>
+  <text class="value" y="83" text-anchor="middle">Ø199.2 mm bore</text>
+</g>
+<text class="value" x="535" y="555">Hood peak at 10.373 m   ·   3 external Ø8 mm stays</text>
+<text x="535" y="588">Projected opening after deducting stays is 662 cm².</text>
+<text x="535" y="615">That is 2.12 times the 312 cm² flue area.</text>
+<text class="note" x="44" y="679">Cold dimensions. Wall thicknesses exaggerated. Confirm wind restraint, terminal performance and sweeping access before fabrication.</text>
+</svg>

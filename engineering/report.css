@@ -1,0 +1,73 @@
+:root{color:#172c36;background:#f8f7f3;font:16px/1.58 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body,h1,h2,h3{margin:0}
+a{color:#08615e;text-underline-offset:.2em}
+a:hover{color:#9d5425}
+header,nav,.brand,.stamp,.row,h2{display:flex;align-items:center}
+header{padding:0 clamp(18px,4vw,72px);justify-content:space-between;background:#0b131e;color:#fff6e7}
+header a,.row,.sheets a,.stamp a{text-decoration:none}
+header a{color:inherit}
+.brand{font:21px Georgia,serif;text-transform:uppercase;letter-spacing:.09em;gap:11px;white-space:nowrap}
+nav{gap:32px;font-size:14px;color:#bac7d6}
+nav a{padding:20px 0;border-bottom:2px solid transparent}
+nav [aria-current=page],header a:hover{color:#ebc38a;border-color:currentColor}
+main{margin:auto;padding:40px 28px 80px;max-width:1240px}
+.stamp,h2 small{font-size:11px;color:#566673;text-transform:uppercase;letter-spacing:.12em;font-weight:650}
+.stamp,h2,.row{justify-content:space-between}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1}
+h1{font-size:clamp(36px,4vw,54px);margin:14px 0 22px}
+h2{font-size:26px;margin:36px 0 14px}
+h2 small{font-family:system-ui,sans-serif}
+h3{font-size:19px;margin:32px 0 6px}
+.notice{border-left:3px solid #a4612f;padding:10px 15px;background:#f3ebe0;font-size:14px;color:#713d1d;margin:0}
+.columns{display:grid;grid-template-columns:28% 1fr;gap:5%}
+.sheets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 18px}
+.sheets a{color:#1a343c;font-size:14px;font-weight:550}
+.sheets img{display:block;width:100%;aspect-ratio:1.45;object-fit:contain;background:white;border:1px solid #d1d6d5;margin-bottom:7px}
+.sheets a:hover img{border-color:#916539;box-shadow:0 4px 10px #44361817}
+.sheets b{font-size:11px;color:#9a602c;margin-right:10px}
+.row{gap:10px;padding:10px 0;border-bottom:1px solid #d9dedc;font-size:15px}
+.row span{color:#8b653e}
+.download{display:inline-block;color:#fff;background:#173a40;padding:10px 17px;border-radius:4px;text-decoration:none;font-size:14px}
+aside .download{margin-top:20px}
+.download:hover{color:white;background:#13645e}
+.paper{max-width:1000px}
+.paper:has(td a[href*="?part="]){max-width:1340px}
+.paper img{display:block;width:100%;background:#fff;border:1px solid #d1d6d5;margin:30px 0}
+.paper h2{border-top:1px solid #c4cecd;padding-top:28px}
+.paper p,.paper li{max-width:86ch}
+.paper .notice{max-width:none}
+.paper li{margin-bottom:9px}
+.scroll{overflow:auto;margin:20px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.45}
+th,td{vertical-align:top;padding:10px 12px;text-align:left;border-bottom:1px solid #d7dcdb}
+th{color:#fff;background:#173a40;white-space:nowrap}
+td:first-child,td:nth-last-child(-n+2){white-space:nowrap}
+td:has(p),td:nth-child(2){white-space:normal;min-width:8em}
+td p{margin-bottom:0}
+tr:nth-child(even){background:#edf0ee}
+pre{white-space:pre-wrap;font:inherit;color:#354952}
+@media(max-width:920px){.sheets{grid-template-columns:repeat(2,minmax(0,1fr))}.columns{grid-template-columns:34% 1fr}}
+@media(max-width:700px){
+  .brand{font-size:0;gap:0}nav{gap:16px;font-size:13px}
+  main{padding:24px 16px 60px}.stamp,h2 small{font-size:10px}.columns{display:flex;flex-direction:column-reverse}
+  .sheets{gap:15px 10px}.sheets a{font-size:13px}.sheets b{margin-right:5px}
+  .paper{font-size:15px}h2{font-size:24px}
+}
+@media print{
+  header,.download,.stamp a{display:none}main{padding:0}body,th,td,a,:root{color:#111;background:white}
+  .scroll{overflow:visible}table{font-size:8pt}th,td{white-space:normal!important;padding:4px;overflow-wrap:anywhere}
+  .paper img,tr,.sheets a{break-inside:avoid}h2,h3{break-after:avoid}
+}
+dl{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);max-width:670px;margin:14px 0 28px;font-size:14px}
+dt,dd{padding:6px 0;border-bottom:1px solid #dce2df;margin:0}
+dd{text-align:right;font-weight:550}
+dd dl{margin:0;font-size:13px}
+dd dt{text-align:left}
+td:last-child{max-width:45ch;white-space:normal}
+@media(max-width:700px){
+  .paper table{font-size:13px}
+  .paper th,.paper td{padding:8px}
+  .paper .scroll:before{display:block;content:"Scroll across to see all columns";font-size:12px;color:#536d78;padding:0 0 6px}
+}
+.report footer{margin-top:34px;font-size:13px;border-top:1px solid #d7dcdb;padding-top:16px}

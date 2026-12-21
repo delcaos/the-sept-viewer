@@ -1,0 +1,361 @@
+<!doctype html><html lang="en"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stove, glazing and draught · The Sept</title><link rel="stylesheet" href="report.css">
+  <link rel="icon" href="star.svg"></head><body class="report">
+  <header><a class="brand" href="../"><img width="34" alt="" src="star.svg">The Sept</a>
+    <nav><a href="../?house=workshop">Workshop</a><a href="../?house=outside">Building tour</a>
+    <a href="./" aria-current="false">Engineering</a></nav></header>
+  <main class="paper">
+    <div class="stamp"><a href="./">← Engineering</a><span>Model 579e7d6d7924</span></div>
+    <h1>Stove, glazing and draught</h1><p class="notice">Concept dimensions for review only. Verify fit, materials, loads, clearances and operating limits with the responsible specialists before fabrication.</p><p><a href="../?house=workshop">Workshop</a> · <a href="../?house=workshop&amp;focus=doors">Loading doors</a> · <a href="../?house=workshop&amp;focus=assembly">Lift and shaft</a> · <a href="../?house=sauna&amp;plan=1">Sauna</a> · <a href="benches.svg">Room section</a> · <a href="plans.svg">Floor plans</a></p>
+<p>The three lower doors face the <a href="../?house=storage">firewood aisle</a>. From the aisle, the hinges are on the left and the handles and lift buttons are on the right. The feed door and the front of the rack are 2.84 m apart, measured in a straight line between their centres in plan. The propane controls sit around the corner, beyond the door swing.</p>
+<p>The nominal diameter is twice the distance from the centre to the outside face of a pane. The seven intakes draw sauna air through the posts, separate from the lift shaft.</p>
+<p><a href="stove.svg"><img src="stove.svg" alt="Stove and hearth at the same scale"></a></p>
+<h2 id="cold-dimensions">Cold dimensions</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Assembly</th>
+<th>Model in mm unless shown</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Glass and frames</td>
+<td>Seven 413 × 684 × 5 panes, 453 × 732 × 3 pressure frames, 7.52 gap between neighbours</td>
+</tr>
+<tr>
+<td>Crown</td>
+<td>932 deck, 762 baffle, 199.2 flue bore, 200 deep basket with an estimated 205 kg of stone</td>
+</tr>
+<tr>
+<td>Pot</td>
+<td>855 shell, 4 wall and 12 liner. The 823 opening continues through GS-104 without a step</td>
+</tr>
+<tr>
+<td>Fire bed</td>
+<td>742 grate at -392 relative to tile. Cage 722 × 150 high, 3 slots per face at 60 × 122 on 100 mm centres, 65.9 L gross envelope</td>
+</tr>
+<tr>
+<td>Supports</td>
+<td>Four removable legs on a 484 square over a 528 square bearing plate. The 170 mm sleeves are welded directly under the grate</td>
+</tr>
+<tr>
+<td>Ash and seal</td>
+<td>954 inside kerb, 20.27 minimum catch beyond bore, 25 × 55 clear trough. The 3 blade has 11 on either side and 31 nominal immersion</td>
+</tr>
+<tr>
+<td>Vertical travel</td>
+<td>860 stroke. The cage meets the loading sill at 100 above the service stop. Minimum cold clearance 40.5 at the bore, 8 per side between tray and shaft</td>
+</tr>
+<tr>
+<td>Shaft and slab</td>
+<td>1032 inside, 1040 outside, 1102 square foot plate through a 1192 square opening</td>
+</tr>
+<tr>
+<td>Service</td>
+<td>840 × 260 feed, 1080 door face. All three doors swing 100.8° into the wood aisle. Keep the swing clear.</td>
+</tr>
+</tbody></table></div>
+<h2 id="raised-glazing-frame">Raised glazing frame</h2>
+<p><a href="glazing-pattern.svg"><img src="glazing-pattern.svg" alt="Room-side hole coordinates and comparison of the four fastener layouts"></a></p>
+<p><strong>7 one-piece frames, 112 M6 studs, 112 recessed stops and 112 flange nuts.</strong> Each pane remains unpierced. Two 24 mm GS-263 risers on GS-262 carry the 4 mm pads at ±140 mm. The glass runs from +76 to +760 above tile.</p>
+<p><strong>Why this grid.</strong> The <a href="https://www.schott.com/en-us/products/robax">glass mounting guidance</a> calls for distributed support and room for the steel and glass to move differently. The stops set the clamping distance. The frame has to spread the load along both 18 mm cushions between stops. Leave 12 mm from every outer edge to the stud line so the Ø18 flange has 3 mm of cold margin. Share the four corners between rails. Three spans of 143 mm across and five of 141.6 mm vertically give nearly equal support spacing. Each end has two dedicated studs between the two on the posts.</p>
+<p><strong>Bending comparison.</strong> The plate calculation applies the same uniform pressure over the gasket footprint in every trial. The selected layout reduces mean deflection over that area by 19.6%, peak deflection there by 12.1% and the largest absolute support reaction by 8.0% relative to the staggered layout. With 14 studs moved to the corners the peak deflection is slightly lower but the 177 mm side spans increase average flex and peak reaction. Adding a seventh row costs 14 more sets across the stove for little further change in peak reaction.</p>
+<p>The model uses <a href="https://link.springer.com/article/10.1186/s40323-020-00164-3">bicubic Hermite plate elements</a> on the flat steel around the window. It assumes uniform thickness, Poisson ratio 0.30, free edges and point restraints in the normal direction with free rotation. The comparison excludes hole details, preload, heat, glass, seal stiffness and flexibility of the welded seats. The corner reactions have the opposite sign to the inner reactions. Check that the nut and shoulder maintain contact under load. Measure the pressure map and bow on a full bay before releasing the design.</p>
+<p><a href="glazing-detail.svg"><img src="glazing-detail.svg" alt="Frame and common M6 stack with a recessed stop"></a></p>
+<p><a href="glazing-head.svg"><img src="glazing-head.svg" alt="Section through an upper fixing and the airwash lip"></a></p>
+<p><strong>Below the deck.</strong> The frame ends at the underside of GS-301. Weld the upper pair to the room face of the 3 mm GS-259 strip. The stud bases stay outside the air channel. The narrow part of each stop clears the glass by 6.5 mm vertically. Check the strip for weld distortion, pull under preload and loss of seal pressure when hot.</p>
+<p><strong>Sightline.</strong> The 356.8 × 602 mm opening runs from +105 to +707, level with the bottom of GS-320. Both seals follow the taller 626 mm opening behind the frame so the glass forms the outer wall of the airwash slot. Check the view at oblique angles on a full bay.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>GS-107 mounting face</th>
+<th align="right">Per pane</th>
+<th>Centres above tile</th>
+<th>Horizontal from centre</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>GS-103 post covers</td>
+<td align="right">12</td>
+<td>64, 205.6, 347.2, 488.8, 630.4, 772</td>
+<td>±214.50</td>
+</tr>
+<tr>
+<td>GS-114 lower wall</td>
+<td align="right">2</td>
+<td>64</td>
+<td>±71.5</td>
+</tr>
+<tr>
+<td>GS-259 head strips</td>
+<td align="right">2</td>
+<td>772</td>
+<td>±71.5</td>
+</tr>
+</tbody></table></div>
+<p><strong>Weld fit.</strong> The <a href="https://bolte.gmbh/download/Welding_studs_capacitor_discharge.pdf#page=7">Bolte PT example, table 1.2</a> has a Ø7.5 ±0.2 mm base flange before welding. The trial limit for the finished root including flash is Ø8 × 1.5 mm. Gauge this on the actual 3 and 4 mm parent stock. Each GS-232 has a Ø6.6 mm through bore and a Ø9 × 2 mm deep counterbore on the weld side. Keep the 1 mm radial land flat against parent steel.</p>
+<p><strong>Fit check.</strong> A centred stop clears the trial root by 0.5 mm radially and 0.5 mm axially. At the full 0.3 mm nominal sideways movement of the stop, only 0.2 mm remains on the tight side before tolerances, weld eccentricity and tilt. Reject rocking, root contact or a lifted seat. Confirm the 28 mm projection after welding and the locking engagement with the actual nut.</p>
+<p><strong>Location.</strong> Centre the two horizontal 7 × 11 mm slots on the post pair at +347.2 above tile. Centre the vertical slot on the inner stud at the left of the lower rail when viewed from the room. The remaining 13 Ø11 mm holes allow movement in both axes.</p>
+<p><strong>Movement.</strong> Vary relative stud pitch in each axis independently by ±0.376% or zero. This represents an assumed 200 K differential using <a href="https://otke-cdn.outokumpu.com/-/media/files/products/therma/outokumpu_therma_range_datasheet.pdf#page=11">310S expansion at 600 °C, table 14</a>. With the guides centred, minimum shank clearance is 0.50 mm and the smallest overlap of a stop shoulder beyond a cut is 1.07 mm. Both cushion loops start 2 mm beyond their seats&#39; clear opening. If they move with the stud grid this leaves at least 1.05 mm of backing beyond the inner edge. Actual tolerances, misalignment and sliding friction consume margin. Check thermal movement, glass isolation and gasket pressure through cycles.</p>
+<p><strong>Cutting.</strong> The 356.8 × 53 mm head strips fit in 2 window offcuts (5 + 2 strips with 6 mm spacing). The side stud pitch is 141.6 mm. Specify finished pane edges.</p>
+<p>At the centre of the <a href="benches.html#entry-and-aisle">750 mm aisle</a>, a vertical patch facing the stove 400 mm above the floor has a <a href="comfort.html">geometric view factor</a> of 0.32 to the glass. The calculation excludes temperatures, reflections, guards and heat from the steel.</p>
+<h2 id="post-air-and-draught">Post air and draught</h2>
+<p><a href="chimney.svg"><img src="chimney.svg" alt="Chimney levels and rain cowl section"></a></p>
+<p>At the <a href="../?house=workshop&amp;focus=chimney-support">ceiling opening</a>, stainless collar BD-832 bears on rails BD-830 above the steel headers. This assembly supports the outer casing. The flue can move separately. The <a href="../?house=workshop&amp;focus=roof">steel roof frame</a> surrounds the opening with seven mitred sections below the <a href="../?house=workshop&amp;focus=decking">profiled steel decking</a>. Confirm the support reactions, casing attachment, thermal movement and fire protection at both penetrations before fabrication.</p>
+<p>The <a href="../?house=outside">flue outlet</a> is <strong>10.20 m above the ground floor</strong>, 3.03 m above the highest modelled roof trim. Effective height from the firebox ceiling is 6.816 m. GS-403 is a 5250 mm upper tube cut from one stock length. The insulated sleeve extends 2399 mm above the jacket cap. Check restraint of the exposed stack under wind load and allow the flue to expand through its guides.</p>
+<p>The <a href="../?house=workshop&amp;focus=cowl">GS-406 rain cowl</a> has a Ø380 mm hood and a 110 mm minimum gap. The projected opening at the bore is 662 cm² after deducting the stays, or 2.12 times the flue area. This geometric estimate excludes any screen or fouling. Confirm loss, wind response, retention, weather protection and sweeping access with the flue supplier.</p>
+<p>The pressure model uses a fixed loss coefficient of 2.35 including exit and cowl, plus 0.033 times pipe length divided by bore. The fixed term preserves the earlier short-stack estimate. The friction factor and open cap proportions follow <a href="https://handbook.ashrae.org/Handbooks/S24/SI/S24_Ch35/S24_Ch35_si.aspx">ASHRAE’s chimney guidance</a>. Verify actual temperatures and terminal losses. With equal flue and outdoor temperatures there is no thermal draught.</p>
+<p>Each 74.9 × 40 mm entry supplies two 25 × 72 mm outlets into adjacent 33 × 75 mm clear channels. The glass forms one side of the slit. The 6 mm centre gap widens to 8.5 mm over each outer quarter. The seal strip ends 24 mm above the lip, with a 1.5 mm inlet bevel.</p>
+<p>The <a href="../?house=air">interactive balance</a> estimates pressure losses using flow areas and assumed coefficients. It cannot establish whether the air wash stays against the full pane at high fire. Test the lower pane, corners, off-centre fuel, draught and spillage before relying on this design.</p>
+<h3 id="fresh-air-and-occupancy-control">Fresh air and occupancy control</h3>
+<p><a href="../?house=fan">Maintenance-room dial</a> · <a href="../?house=workshop&amp;focus=supply">Roof duct and jacket</a> · <a href="../?house=air">Interactive pressure balance</a> · Calculation</p>
+<p><strong>Guest plan.</strong> The normal maximum is <strong>12 guests</strong>. At 25 m³/h per guest the top dial target is <strong>300 m³/h</strong>. Temporary surges to <strong>18 guests</strong> during crossovers and special events share the same supply. At the design target this gives 16.7 m³/h per guest during a surge. No higher setting or approved duration is assumed. Check air quality, duration and escape for both cases before use.</p>
+<p><strong><a href="../?house=pickup&amp;light=day">Direct eaves intake</a>.</strong> Outdoor air enters a 449.5 × 300 mm weather louvre above the Warrior window. Its centre is 5.50 m above the ground floor. Behind the insect screen and filter, the inlet box feeds the roof fan. The screened plunge condenser discharges outdoors independently.</p>
+<p>Verify weather protection, filter access, drainage and the outdoor intake position against applicable requirements. Check exposure to chimney smoke, relief air and condenser discharge in different winds. Confirm ventilation rates for the proposed occupancy.</p>
+<h3 id="quiet-ventilation">Quiet ventilation</h3>
+<p><a href="../?house=workshop&amp;focus=silencer">Inspect the isolated fan and silencer</a> · <a href="acoustics.svg">Dimensioned supply section</a> · <a href="benches.html#acoustic-ceiling">Acoustic ceiling</a></p>
+<p><strong>Supply path.</strong> The louvre, insect mesh and filter feed the Systemair K 150 EC sileo fan. Two 60 mm flexible joints and a cradle on four 30 mm resilient mounts separate it from the air path and joists. Keep the connectors slack, support the duct independently and check for rigid bridges. The 350 mm gradual expansion feeds a bushed backdraught flap with cushioned stops. Check for flutter at each dial setting. See <a href="https://handbook.ashrae.org/handbooks/A23/SI/a23_ch49/a23_ch49_si.aspx">ASHRAE guidance on duct vibration</a>.</p>
+<p><strong>Silencer.</strong> Allow 125 mm of duct after the flap, a 900 mm straight-through silencer and 199 mm to GS-408. Both ducts include 60 mm for the inset connections. Keep the Ø250 mm bore clear. The Ø307 mm seams leave only 6.5 mm vertically above joist level. Each support rail dips between joists beneath the clamp. The 20 mm pads support the silencer independently of the fan. Verify loaded clearances, insulation and removal access.</p>
+<p>The <a href="https://itsolution.lindab.com/LindabWebProductsDoc/PDF/Documentation/ADS/de/Technical/slu.pdf?v=5249429981130544548#page=2">Lindab SLU 250 × 900, 25 mm series</a> provides the following reference insertion losses. These apply to the duct path alone. Confirm the local product, protected infill, hygiene, condensation, fan-off heat exposure, generated noise and pressure drop.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Octave band (Hz)</th>
+<th align="right">125</th>
+<th align="right">250</th>
+<th align="right">500</th>
+<th align="right">1000</th>
+<th align="right">2000</th>
+<th align="right">4000</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Reference insertion loss (dB)</td>
+<td align="right">1</td>
+<td align="right">3</td>
+<td align="right">7</td>
+<td align="right">19</td>
+<td align="right">19</td>
+<td align="right">9</td>
+</tr>
+</tbody></table></div>
+<p><strong>Air speeds.</strong> At the 300 m³/h design target the nominal silencer velocity is 1.70 m/s. The jacket takes air up around the outer sleeve and back down beside the separate flue. Leave the full annular outlet open, with a smooth edge at the ceiling. Mean discharge is 1.31 m/s cold or 1.70 m/s for 30% expansion at the same reference flow. Confirm local jets, whistle, temperatures and heat recovery on site.</p>
+<p><strong>Noise budget.</strong> Aim for combined services below 35 dBA at seated ear height on both tiers. Allocate 29 dBA to ventilation including relief, 29 dBA to the entire plunge plant and 29 dBA to all remaining equipment. Independent sources at these limits sum to 33.8 dBA. These are selection targets. Predicting room levels requires fan and plant sound spectra at the actual duty, transmission paths, silencer self-noise and room absorption. Pay particular attention to low-frequency hum where the silencer has little effect.</p>
+<p><strong>Acceptance check.</strong> Measure the background separately, then test with the room empty, door closed and ventilation at each occupied setting. Cycle the plunge plant independently of the roof fan. Check for tones, whistle, chatter and vibration as well as overall level. Verify flows, room pressure, CO₂ and draught at the same settings. Do not throttle the relief or reduce required outdoor air to pass the noise test.</p>
+<p>The <a href="../?house=plant">pump</a> has four 31 mm resilient feet and flexible water connections. The <a href="../?house=condenser">condenser</a> sits on four 25 mm pads with vibration eliminators on both lines. Confirm the compressor mounts, isolator loads, deflection, line orientation, pressure ratings, restraints and flexible travel with the suppliers.</p>
+<p><strong>Relief path.</strong> A 300 × 90 mm sleeve runs from a lockable round-bar grille under the footrest through both bench fronts and the wall to outdoors. The nominal opening after screens and grille is 216 cm². The closed door adds an assumed 186.8 cm² from its perimeter gap. Both paths use a discharge coefficient of 0.62 and common outdoor pressure. The model omits other leakage and vertical pressure differences across the hot sauna.</p>
+<p><strong>Operator control.</strong> BD-437 is a manual 0–10 V controller on the maintenance-room partition, 1500 mm above the floor. The dial sets the outdoor-air fan only. The BR4 appears only as an earlier airflow comparison. These calculations exclude LPG combustion. The marks adapt the earlier fan control to the 12-guest plan. Upper marks assume 25 m³/h per guest at the top of each band, with no credit for opening the door. The low mark preserves the original 125 m³/h minimum against a warm jacket. These are provisional design assumptions. Verify required occupancy rates and room air quality against applicable ventilation requirements.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Dial</th>
+<th align="right">Target m³/h</th>
+<th align="right">Estimated speed</th>
+<th align="right">Cold supply m³/h</th>
+<th align="right">Cold room Pa</th>
+<th align="right">Cold margin Pa</th>
+<th align="right">Cold with BR4 margin Pa</th>
+<th align="right">Warm supply m³/h</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Off</td>
+<td align="right">0</td>
+<td align="right">0.0%</td>
+<td align="right">0.0</td>
+<td align="right">-0.07</td>
+<td align="right">-1.24</td>
+<td align="right">-1.68</td>
+<td align="right">0.0</td>
+</tr>
+<tr>
+<td>1–4 guests</td>
+<td align="right">125</td>
+<td align="right">26.4%</td>
+<td align="right">130.7</td>
+<td align="right">+0.74</td>
+<td align="right">-0.43</td>
+<td align="right">-0.87</td>
+<td align="right">126.8</td>
+</tr>
+<tr>
+<td>5–8 guests</td>
+<td align="right">200</td>
+<td align="right">41.4%</td>
+<td align="right">204.4</td>
+<td align="right">+2.23</td>
+<td align="right">+1.06</td>
+<td align="right">+0.62</td>
+<td align="right">201.9</td>
+</tr>
+<tr>
+<td>9–12 guests / warm-up</td>
+<td align="right">300</td>
+<td align="right">61.6%</td>
+<td align="right">303.8</td>
+<td align="right">+5.52</td>
+<td align="right">+4.35</td>
+<td align="right">+3.92</td>
+<td align="right">302.0</td>
+</tr>
+</tbody></table></div>
+<h3 id="draught-with-the-fan-running">Draught with the fan running</h3>
+<p><strong>Cold-start sensitivity.</strong> At 20 °C indoors, outdoors and in the flue, buoyancy contributes zero. With the highest mark, a clean filter, the sauna door shut and 31 m³/h through the posts, the calculated room pressure is +5.52 Pa. The stove path needs 1.17 Pa, leaving <strong>+4.35 Pa</strong>. Adding the <a href="https://www.leister.com/en-ch/product/Igniter-BR4/146-296">BR4 catalogue airflow</a> of 360 L/min to the flue while holding the post flow constant leaves <strong>+3.92 Pa</strong>. This sensitivity case takes no credit for jet pressure or heat. The gas burner needs a separate assessment of combustion air, flue flow and service-room pressure.</p>
+<p>The previous passive case gave -1.46 Pa using a hypothetical 200 cm² opening. Fan-off here uses the restored grille and door gap with the supply damper shut. The comparison below holds the dial at its highest mark. Each disturbance is applied independently. The loaded filter has three times the clean pressure drop at the same flow. The leakage case doubles the door gap area only. The open-door case sets room pressure to outdoor pressure and omits two-way exchange.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th align="right">Post flow m³/h</th>
+<th align="right">Supply m³/h</th>
+<th align="right">Sauna Pa</th>
+<th align="right">Stack Pa</th>
+<th align="right">Required Pa</th>
+<th align="right">Margin Pa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../?house=air&amp;case=0&amp;fan=full">Cold start</a></td>
+<td align="right">31</td>
+<td align="right">303.8</td>
+<td align="right">+5.52</td>
+<td align="right">0.00</td>
+<td align="right">1.17</td>
+<td align="right">+4.35</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=1&amp;fan=full">BR4 reference · 21.6 m³/h</a></td>
+<td align="right">31</td>
+<td align="right">303.8</td>
+<td align="right">+5.52</td>
+<td align="right">0.00</td>
+<td align="right">1.61</td>
+<td align="right">+3.92</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=2&amp;fan=full">Cold + 50 m³/h extract</a></td>
+<td align="right">31</td>
+<td align="right">305.5</td>
+<td align="right">+3.74</td>
+<td align="right">0.00</td>
+<td align="right">1.17</td>
+<td align="right">+2.57</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=3&amp;fan=full">Cold + 3 Pa at cowl</a></td>
+<td align="right">31</td>
+<td align="right">303.8</td>
+<td align="right">+5.52</td>
+<td align="right">0.00</td>
+<td align="right">4.17</td>
+<td align="right">+1.35</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=4&amp;fan=full">Cold + twice the leakage</a></td>
+<td align="right">31</td>
+<td align="right">306.5</td>
+<td align="right">+2.63</td>
+<td align="right">0.00</td>
+<td align="right">1.17</td>
+<td align="right">+1.46</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=5&amp;fan=full">Cold + loaded filter</a></td>
+<td align="right">31</td>
+<td align="right">275.8</td>
+<td align="right">+4.45</td>
+<td align="right">0.00</td>
+<td align="right">1.17</td>
+<td align="right">+3.28</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=6&amp;fan=full">Cold + open sauna door</a></td>
+<td align="right">31</td>
+<td align="right">308.9</td>
+<td align="right">0.00</td>
+<td align="right">0.00</td>
+<td align="right">1.17</td>
+<td align="right">-1.17</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=7&amp;fan=full">Low demand</a></td>
+<td align="right">31</td>
+<td align="right">301.2</td>
+<td align="right">+5.42</td>
+<td align="right">20.48</td>
+<td align="right">1.63</td>
+<td align="right">+24.26</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=8&amp;fan=full">Warm stove</a></td>
+<td align="right">54</td>
+<td align="right">302.0</td>
+<td align="right">+4.56</td>
+<td align="right">30.63</td>
+<td align="right">5.36</td>
+<td align="right">+29.83</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=9&amp;fan=full">Warm + 10 Pa at cowl</a></td>
+<td align="right">54</td>
+<td align="right">302.0</td>
+<td align="right">+4.56</td>
+<td align="right">30.63</td>
+<td align="right">15.36</td>
+<td align="right">+19.83</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=10&amp;fan=full">High demand</a></td>
+<td align="right">87.75</td>
+<td align="right">303.0</td>
+<td align="right">+3.44</td>
+<td align="right">35.40</td>
+<td align="right">15.11</td>
+<td align="right">+23.73</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=11&amp;fan=full">High + 10 Pa at cowl</a></td>
+<td align="right">87.75</td>
+<td align="right">303.0</td>
+<td align="right">+3.44</td>
+<td align="right">35.40</td>
+<td align="right">25.11</td>
+<td align="right">+13.73</td>
+</tr>
+<tr>
+<td><a href="../?house=air&amp;case=12&amp;fan=full">Cold + triple silencer loss</a></td>
+<td align="right">31</td>
+<td align="right">299.8</td>
+<td align="right">+5.36</td>
+<td align="right">0.00</td>
+<td align="right">1.17</td>
+<td align="right">+4.19</td>
+</tr>
+</tbody></table></div>
+<p><strong>How to read the numbers.</strong> The calculation intersects the approximate <a href="https://docs.planning.org.uk/20250402/53/_GRNW_DCAPR_123632/qs1flepkx8abil7x.pdf#page=4">Systemair K 150 EC fan curve</a> with the installed resistance at a fixed speed. All occupied marks are calibrated with a warm jacket, closed door, clean filter and no stove draw. At fixed speed the predicted supply changes with the stove and filter condition. Speed percentages are estimates, not controller voltages. Warm cases assume 2 Pa of opposing jacket buoyancy and air volume increases of 15% and 30% in the two passages. Room and fan flows are referenced to 20 °C with air density 1.2 kg/m³.</p>
+<p>At cold start the fan develops 52.46 Pa. The eaves louvre uses 2.82 Pa, filter 17.81 Pa, entry and transition 14.06 Pa, flexible joints 2.81 Pa, silencer 2.31 Pa, damper and straight duct 1.82 Pa and jacket 5.32 Pa. Only the remaining room pressure contributes to draught. Supply equals post flow plus extraction and net relief. Margin equals thermal stack head plus room pressure less post, baffle, pipe and adverse terminal pressure losses. An imposed cowl pressure is a separate disturbance from a room extract.</p>
+<p>The two flexible joints together assume a loss coefficient of 0.2 at the fan spigot. Allow 1 Pa at 200 m³/h for the silencer, scaling with flow squared. Tripling that allowance at the same fan speed gives 299.8 m³/h and a +4.19 Pa cold margin. Measure these losses before setting the dial.</p>
+<p><strong>Before relying on a start.</strong> The test points impose flow. They cannot predict starting time, igniter performance, reverse flow, CO or smoke containment. Check filter loading, actual fan and relief flows, blocked or open paths, room and flue pressures, and the effect of gusts and simultaneous extraction. Commission the dial using measured airflow and CO₂. Have a qualified combustion specialist verify cold-start draught, spillage, jacket isolation and fan or power failure behaviour before firing. Check draught protection for the proposed burner. No safety interlock is implemented by this viewer.</p>
+<h2 id="hearth-lift-and-upper-stop">Hearth lift and upper stop</h2>
+<p><a href="../?house=workshop&amp;focus=stop">Replay the upper stop</a> · <a href="../?house=workshop&amp;focus=lift">Whole lift</a> · <a href="hearth-lift.html">Hearth lift study</a></p>
+<p><strong>Retain the jack and 874 mm pit.</strong> Two GS-713 nuts on the screw tail carry the steel GS-742 washer directly against the underside of GS-717. Moving the pair toward the jack reduces the rise by 1 mm per flat. The upper stop reacts through the stand and jack. Only the lower stop in the pit retains a buffer.</p>
+<p><a href="lift-stop.svg"><img src="lift-stop.svg" alt="Upper stop at approach and torque cutoff"></a></p>
+<p>At 850 mm rise, the GS-738 approach switch calls for slow travel. The workshop models the final 10 mm at 2.1 mm/s. GS-740 estimates motor torque from armature current and cuts drive on a trip. Release the command before lowering. A trip before approach or during descent, loss of the approach signal while raising, overload or timeout locks out the drive. The separate DOWN switch inhibits descent 10 mm above the service datum.</p>
+<p><strong>Limits of the indication.</strong> The controller has no height input. The workshop calculates washer gap and sand dip from the geometry. A jam during approach gives the same torque trip as steel contact. The trip cannot confirm seating, prove the seal or authorise ignition.</p>
+<p><strong>Cold validation.</strong> At nominal stop height, check 31 mm sand immersion around the perimeter and 10 mm clearance beneath the blade. Confirm repeated rigid seating with the jack supplier. Measure travel current, peak force, overrun and release torque under load before specifying a cutoff. Validate switch operation, fault response, independent overload protection and load retention. The torque threshold is unset.</p>
+<h2 id="weight-and-service">Weight and service</h2>
+<p>The grate rests on four matched Ø25.4 × 270 mm legs in tray locators. Check weld clearance at the outer slits, grate distortion under load and free movement in the sleeves through thermal cycles.</p>
+<p>GS-610 and GS-611 form a <strong>6.6 kg</strong> <a href="../?house=workshop&amp;focus=cage">lift-off ring</a>. Three GS-628 stops locate the ring. All seven faces have the same pattern with 40 mm bars between the slots. Each centre slot can align with the Ø50 mm ignition port at bay 2, 75 mm above the raised grate.</p>
+<h3 id="custom-fixed-propane-burner">Custom fixed propane burner</h3>
+<p>The <a href="../?house=workshop&amp;focus=igniter">custom fixed burner</a> has a permanent flange and a separate ceiling support. The <a href="../?house=workshop&amp;focus=controls">flame dial</a> on the control column sets the requested flame level only. A trained operator must hold the spring-return lever and watch the gas flame continuously. The <a href="sightlines.html">operator sightline check</a> found no clear view of the three points tested. The <a href="../?house=operator">maintenance room TV</a> gives a room overview. It cannot confirm ignition or flame loss.</p>
+<p>The <a href="../?house=workshop&amp;focus=damper">manual damper</a> stays between the fixed burner and the <a href="../?house=workshop&amp;focus=cutaway">existing 250 mm stove passage</a>. One solid plate slides 76 mm horizontally between fixed stops. The handle moves by hand in both directions. The closed face contacts a continuous ring in the cold model. Hot sealing, heat soak during wood firing and resistance to ash need testing. The damper cannot isolate fuel.</p>
+<p>The <a href="../?house=staff">cylinders against the service wall</a> and <a href="../?house=workshop&amp;focus=gasline">supply line</a> reserve space only. See the <a href="attended-burner.html">burner brief</a> for the limits and required assessment. Unspecified purchased component masses are excluded.</p>
+<h3 id="service-access">Service access</h3>
+<p><strong>Baffle removal (GS-309)</strong> requires a cold stove. Removing one pane gives access to the hangers, but the baffle is too large to pass through the opening. With the hearth raised, release the baffle from its three hangers, realign its flats with the lined pot and lower it level onto the empty charge cage. Lower the hearth to the service stop and withdraw the baffle in one piece through the maintenance-room ash door (GS-551).</p>
+<p>At the cold service stop, the model allows the ring and grate to pass separately through the ash door. The ring lifts 30 mm to clear the stops. The grate, welded sleeves and stops weigh <strong>24.8 kg</strong> and require 180 mm of assisted lift to clear the legs. Verify lifting points and handling space with a mock-up.</p>
+<p>The hearth weighs 109.7 kg including sand. The carrier adds 53.6 kg, making <strong>163.4 kg moving before fuel and ash</strong>.</p>
+<p>The <a href="https://grunn.com.br/wp-content/uploads/2021/06/Manual-tecnico-do-macaco-mecanico-de-fuso-trapezoidal-da-serie-ZE-versao-R-25kn-30x6-da-Zimm-Ingles.pdf#page=1">ZIMM ZE-25-S catalogue</a> gives preliminary torque factors of 0.63 and 0.20 N·m/kN. At 1.60 kN the old ratio calls for about 1.01 N·m, above the model motor&#39;s 0.95 N·m. The <a href="https://zimm.com/wp-content/uploads/2024/12/S-Trapezoidal-screw-ZE-series-25kn.pdf">low-speed jack</a> at 24 to 1 gives 0.32 N·m running and 0.48 N·m breakaway. Nominal travel is 0.25 mm/rev at 2500 rpm. The model takes 86.4 seconds from the service datum to the upper stop, including slow approach.</p>
+<p><strong>Cold concept only.</strong> Recheck loaded duty, drive and cutoff selection, restraint on power loss, guides, shelf and slab support, door hinges, seal engagement and hot movement. Check draught, spillage, ventilation, surface temperatures and guarding with a qualified team before any firing. The general solid-fuel guidance does not establish a safe walkway for this custom installation.</p>
+
+  </main></body></html>

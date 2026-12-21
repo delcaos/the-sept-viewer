@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Attended burner · The Sept</title><link rel="stylesheet" href="report.css">
+  <link rel="icon" href="star.svg"></head><body class="report">
+  <header><a class="brand" href="../"><img width="34" alt="" src="star.svg">The Sept</a>
+    <nav><a href="../?house=workshop">Workshop</a><a href="../?house=outside">Building tour</a>
+    <a href="./" aria-current="false">Engineering</a></nav></header>
+  <main class="paper">
+    <div class="stamp"><a href="./">← Engineering</a><span>Model 579e7d6d7924</span></div>
+    <h1>Attended burner</h1><p class="notice">Concept dimensions for review only. Verify fit, materials, loads, clearances and operating limits with the responsible specialists before fabrication.</p><p><strong>A trained operator must remain at the controls and watch the gas flame continuously from ignition through confirmed shutdown.</strong> If the operator loses sight of the flame or needs to step away, gas operation ends. The same rule applies to lighting wood, displaying a flame and providing auxiliary heat.</p>
+<h2 id="cold-model">Cold model</h2>
+<p>The custom <a href="../?house=workshop&amp;focus=installed">side mount</a> replaces the BR4 in the model. The port is centred on the flat facing the sauna door in Bay 2. It points inward at the centre of the stove, 2283 mm above the service floor. A permanent flange and a separate ceiling hanger support the head. The flange also retains the damper blade in its guides. The burner stays exposed to stove heat even with the gas off.</p>
+<p>The <a href="../?house=workshop&amp;focus=controls">grip, hold lever and flame dial</a> sit on a single straight column below the burner. The grip centre is 1593 mm above the floor. Facing the burner, the separate damper handle is 150 mm left of the burner centreline when closed and 226 mm left when open. The three shaft doors open into the wood aisle, clear of both controls. Verify hand clearance, control temperatures and support under load.</p>
+<p>The <a href="../?house=camera">recessed camera</a> sits in Bay 5 across from the burner. The lens is 200 mm behind the interior lining and 2150 mm above the tile, on the terrace side of the clear double glazing. A fixed bracket hangs from the outer window reveal in front of the removable artwork. The model leaves the sealed unit intact. Check reflected glare, condensation, cable routing and peak enclosure temperature before specifying hardware.</p>
+<p>The <a href="../?house=operator">operator’s 50-inch TV</a> sits on the concrete wall beside the lockers, centred 1650 mm above the maintenance floor. It shows the simulated Bay 5 view from the controls. The model captures no audio or video. Review the mount, cable penetrations, heat exposure, glare, guest privacy and loss of picture before specifying equipment.</p>
+<p>The <a href="../?house=workshop&amp;focus=camera&amp;frame=room">wide view</a> looks down 23° with a 84° vertical field. The <a href="camera-coverage.svg">floor map</a> samples sightlines 150 mm above the tile. The stove and the near bench hide parts of the aisle, even with nobody present. The operator could miss someone on the floor.</p>
+<p>The <a href="../?house=workshop&amp;focus=camera&amp;wood=0">empty hearth</a> exposes part of the port through the cage. All three test points are visible in the cold model. The <a href="../?house=workshop&amp;focus=camera&amp;wood=75">wood load</a> blocks all three. The simulation renders the crop at full resolution and omits reflections from steam and any occupants. It cannot establish whether a propane flame is present.</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Design intent</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../?house=workshop&amp;focus=damper">Manual damper</a></td>
+<td>Viewed from the burner, pull left to open and push right to close. One solid blade travels 76 mm horizontally. At the open stop it clears the ring. At the closed stop it covers the full seat. The lower guide carries its weight. Both movements are manual. The damper cannot isolate LPG.</td>
+</tr>
+<tr>
+<td><a href="../?house=workshop&amp;focus=controls">Hand lever</a></td>
+<td>Manual ignition and spring return. Release must shut off all burner gas, including any pilot. No latch or automatic restart. Independent protection must work while the lever is held.</td>
+</tr>
+<tr>
+<td>Flame dial</td>
+<td>Low to high. The setting cannot admit gas by itself. The preview has no calibrated power, gas flow or live firing.</td>
+</tr>
+<tr>
+<td>Fixed gas supply</td>
+<td>The supply needs independent isolation. Verify the burner, mount, valve and connection temperatures throughout a wood fire and after shutdown.</td>
+</tr>
+</tbody></table></div>
+<p>The two <a href="../?house=workshop&amp;focus=bottles">outdoor cylinders</a> stand on a pad against the solid exterior wall to the left of the <a href="../?house=staff">staff entry</a>. Wall rails restrain both cylinders. The <a href="../?house=workshop&amp;focus=gasline">schematic line</a> rises on that wall and continues overhead inside. Cylinder capacity, wall fixings, separation from openings, air intakes, drains and ignition sources, isolation, route, wall penetration and permanent connection need site review. The layout and graphic thickness carry no installation specification.</p>
+<h2 id="before-any-live-use">Before any live use</h2>
+<ul>
+<li><strong>Visibility.</strong> The operator must be able to distinguish the burner flame from burning wood while holding the lever. The <a href="sightlines.html">sightline check</a> found <strong>0 of 54 clear rays</strong> with the service doors closed. It sampled 18 positions near the grip, with eye heights of 1.50, 1.65 and 1.80 m. Targets were 1, 100 and 200 mm inside the lining along the port axis. Even with the burner, shutter and fuel omitted, the stove and its passage blocked the view. These points do not predict flame shape. A direct viewing provision must be demonstrated from the controls under firing conditions.</li>
+<li><strong>Sliding seal.</strong> The blade slides directly over the stationary ring. The cold model checks nominal contact only. Verify sliding force, wear, retention at both stops and hot leakage with ash, distortion and repeated heat cycles. Check that gas cannot flow with the shutter obstructing the port.</li>
+<li><strong>Flame loss.</strong> Consider a <a href="https://customer.resideo.com/resources/Techlit/TechLitDocuments/60-0000s/60-2087.pdf">thermoelectric valve</a> only if flame loss reliably closes the supply despite heat from embers, logs and the refractory. Assess wood ignition, gas-only heat and sustained mixed firing separately.</li>
+<li><strong>Air and containment.</strong> Evaluate the moving hearth, flue spillage and the potential for LPG to accumulate in the lift pit. The <a href="stove.html#draught-with-the-fan-running">wood-stove airflow study</a> excludes gas. If safe gas operation depends on continuous forced ventilation, review automatic gas cut-off on ventilation failure with the gas specialist.</li>
+</ul>
+<p><strong>Recommendation.</strong> Keep this as a cold fit study until a combustion specialist verifies the complete appliance and its approval pathway. The fixed burner must be designed and tested for this use. Use a licensed gasfitter for the fixed supply and installation.</p>
+
+  </main></body></html>

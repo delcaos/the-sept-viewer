@@ -1,0 +1,1 @@
+var e=2*Math.PI/7,t=Array.from({length:7},(e,t)=>t);function n(t,n,r){let i=t*Math.tan(e/2),a=n=>[n,t-Math.max(0,n-i)*Math.tan(e)];return[a(r),...n<i&&i<r?[a(i)]:[],a(n)]}export{t as n,n as r,e as t};
