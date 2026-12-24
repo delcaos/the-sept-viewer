@@ -1,0 +1,1 @@
+var e=`./assets/parts-6c76341dcc5b.json`,t=`./assets/assemblies-6c76341dcc5b.glb`,n=`6c76341dcc5b`;export{n,t as r,e as t};
