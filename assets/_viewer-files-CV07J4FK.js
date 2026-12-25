@@ -1,1 +1,0 @@
-var e=`./assets/parts-245e354ae741.json`,t=`./assets/assemblies-245e354ae741.glb`,n=`245e354ae741`;export{n,t as r,e as t};
