@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="940" viewBox="0 0 1440 940">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="974" viewBox="0 0 1440 974">
 <title>Raised pressure frame and weld relief at GS-232</title>
 <rect x="0" y="0" width="1440" height="940" fill="#fbfaf6" rx="0" />
 <text x="40" y="44" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#08776f" text-anchor="start">THE SEPT    /    950 mm STOVE    /    GLAZING</text>
-<text x="38" y="93" font-family="Georgia,serif" font-size="40" font-weight="400" fill="#173844" text-anchor="start">Sixteen fixings per pane</text>
+<text x="38" y="93" font-family="Georgia,serif" font-size="40" font-weight="400" fill="#173844" text-anchor="start">16 fixings per pane</text>
 <text x="1400" y="86" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#536e77" text-anchor="end">COLD DESIGN   /   mm   /   HEIGHTS ABOVE TILE</text>
 <path d="M40 117H1400M540 138V880M562 577H1400M40 893H1400" fill="none" stroke="#bacbc8" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="40" y="158" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#173844" text-anchor="start">01    GS-230    /    Room side</text>
@@ -11,49 +11,49 @@
 <rect x="70.46" y="247.7" width="351.07" height="567.3" fill="#34515e" rx="4.65" />
 <rect x="107.73" y="295.75" width="276.54" height="478.18" fill="#def0eb" rx="0" />
 <rect x="85.96" y="266.3" width="320.07" height="530.1" fill="none" rx="2" stroke="#7ce5d2" stroke-width="1.8" stroke-dasharray="6 3"/>
-<circle cx="412.24" cy="805.7" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="412.24" cy="805.7" r="6.975" fill="#9cafb3"/>
 <circle cx="412.24" cy="805.7" r="2.325" fill="#173844"/>
 <path d="M421.24 805.7H438" fill="none" stroke="#9cafb3" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="445" y="810.7" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">+64</text>
-<circle cx="79.76" cy="805.7" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="79.76" cy="805.7" r="6.975" fill="#9cafb3"/>
 <circle cx="79.76" cy="805.7" r="2.325" fill="#173844"/>
-<circle cx="412.24" cy="695.96" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="412.24" cy="695.96" r="6.975" fill="#9cafb3"/>
 <circle cx="412.24" cy="695.96" r="2.325" fill="#173844"/>
 <path d="M421.24 695.96H438" fill="none" stroke="#9cafb3" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="445" y="700.96" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">+205.6</text>
-<circle cx="79.76" cy="695.96" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="79.76" cy="695.96" r="6.975" fill="#9cafb3"/>
 <circle cx="79.76" cy="695.96" r="2.325" fill="#173844"/>
-<circle cx="412.24" cy="586.22" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="412.24" cy="586.22" r="6.975" fill="#9cafb3"/>
 <circle cx="412.24" cy="586.22" r="2.325" fill="#173844"/>
 <path d="M421.24 586.22H438" fill="none" stroke="#9cafb3" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="445" y="591.22" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">+347.2</text>
-<circle cx="79.76" cy="586.22" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="79.76" cy="586.22" r="6.975" fill="#9cafb3"/>
 <circle cx="79.76" cy="586.22" r="2.325" fill="#173844"/>
-<circle cx="412.24" cy="476.48" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="412.24" cy="476.48" r="6.975" fill="#9cafb3"/>
 <circle cx="412.24" cy="476.48" r="2.325" fill="#173844"/>
 <path d="M421.24 476.48H438" fill="none" stroke="#9cafb3" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="445" y="481.48" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">+488.8</text>
-<circle cx="79.76" cy="476.48" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="79.76" cy="476.48" r="6.975" fill="#9cafb3"/>
 <circle cx="79.76" cy="476.48" r="2.325" fill="#173844"/>
-<circle cx="412.24" cy="366.74" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="412.24" cy="366.74" r="6.975" fill="#9cafb3"/>
 <circle cx="412.24" cy="366.74" r="2.325" fill="#173844"/>
 <path d="M421.24 366.74H438" fill="none" stroke="#9cafb3" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="445" y="371.74" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">+630.4</text>
-<circle cx="79.76" cy="366.74" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="79.76" cy="366.74" r="6.975" fill="#9cafb3"/>
 <circle cx="79.76" cy="366.74" r="2.325" fill="#173844"/>
-<circle cx="412.24" cy="257" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="412.24" cy="257" r="6.975" fill="#9cafb3"/>
 <circle cx="412.24" cy="257" r="2.325" fill="#173844"/>
 <path d="M421.24 257H438" fill="none" stroke="#9cafb3" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="445" y="262" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">+772</text>
-<circle cx="79.76" cy="257" r="6.9750000000000005" fill="#9cafb3"/>
+<circle cx="79.76" cy="257" r="6.975" fill="#9cafb3"/>
 <circle cx="79.76" cy="257" r="2.325" fill="#173844"/>
-<circle cx="301.41" cy="805.7" r="6.9750000000000005" fill="#f1ae4c"/>
+<circle cx="301.41" cy="805.7" r="6.975" fill="#f1ae4c"/>
 <circle cx="301.41" cy="805.7" r="2.325" fill="#173844"/>
-<circle cx="190.59" cy="805.7" r="6.9750000000000005" fill="#f1ae4c"/>
+<circle cx="190.59" cy="805.7" r="6.975" fill="#f1ae4c"/>
 <circle cx="190.59" cy="805.7" r="2.325" fill="#173844"/>
-<circle cx="301.41" cy="257" r="6.9750000000000005" fill="#f1ae4c"/>
+<circle cx="301.41" cy="257" r="6.975" fill="#f1ae4c"/>
 <circle cx="301.41" cy="257" r="2.325" fill="#173844"/>
-<circle cx="190.59" cy="257" r="6.9750000000000005" fill="#f1ae4c"/>
+<circle cx="190.59" cy="257" r="6.975" fill="#f1ae4c"/>
 <circle cx="190.59" cy="257" r="2.325" fill="#173844"/>
 <path d="M190.59 345.75H301.41M190.59 339.75v12M301.41 339.75v12" fill="none" stroke="#536e77" stroke-width="1.4" stroke-dasharray="none"/>
 <text x="246" y="336.75" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#173844" text-anchor="middle">143 pitch</text>
@@ -120,4 +120,5 @@
 <text x="965" y="820" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#173844" text-anchor="start">1 radial land on the parent steel.</text>
 <text x="965" y="858" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#173844" text-anchor="start">Centred clearance   ·   0.5 radial   /   0.5 axial</text>
 <text x="40" y="923" font-family="Arial,sans-serif" font-size="16" font-weight="400" fill="#536e77" text-anchor="start">7 frames   /   112 sets   /   Check actual welds, full seating, thread engagement, seal compression and hot movement. Concept only.</text>
-</svg>
+<g transform="translate(0 940)"><rect width="1440" height="34" fill="#f5f5ef"/>
+<text x="1418" y="23" style="font:16px Arial,sans-serif;fill:#285956;text-anchor:end">Model d73a9ada2c95</text></g></svg>
