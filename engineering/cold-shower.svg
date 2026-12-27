@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 934" width="1340" height="934" role="img" aria-labelledby="title">
+<title id="title">The Sept — Cold rain shower, hydraulic valve and flow restrictor</title>
+<style>
+text{font:17px Arial,sans-serif;fill:#213535}
+.title{font:40px Georgia,serif}.heading{font:25px Georgia,serif}
+.kicker{font:bold 13px Arial,sans-serif;letter-spacing:2px;fill:#195856}
+.measure{font-size:16px;text-anchor:middle}.small{font-size:15px}
+.rule{stroke:#8a988f;fill:none}.divider{stroke:#b0a18d;fill:none}
+.brass{fill:#d8a35e;stroke:#694924;stroke-width:1.3}
+.ink{fill:#173d42}.enamel{fill:#fff0c9;text-anchor:middle;font-weight:bold}
+</style>
+<rect width="1340" height="900" fill="#faf8f2"/>
+<text x="50" y="44" class="kicker">THE SEPT   /   UPPER TERRACE   /   SHOWER</text>
+<text x="50" y="99" class="title">Cold rain shower</text>
+<text x="1288" y="92" class="heading" text-anchor="end">9 L/min  ×  20 s  ÷  60  =  3 L per rinse</text>
+<path class="divider" d="M50 125H1290 M592 154V810 M50 832H1290"/>
+<text x="50" y="165" class="kicker">01   /   SIDE ELEVATION</text>
+<text x="635" y="165" class="kicker">02   /   VALVE AND RESTRICTOR</text>
+<path class="rule" d="M211 211v-26 M327.25 220v-35 M211 195H327.25"/>
+<path stroke="#283f40" d="M206 200l10-10 M322.25 200l10-10"/>
+<text x="269.125" y="187" class="measure">465</text>
+<path class="rule" d="M65 244.5H293.75 M75 244.5V782"/>
+  <path stroke="#283f40" d="M70 249.5l10-10 M70 787l10-10"/>
+  <g transform="translate(65 513.25) rotate(-90)"><text class="measure">2150</text></g><path class="rule" d="M128 519.5H211 M138 519.5V782"/>
+  <path stroke="#283f40" d="M133 524.5l10-10 M133 787l10-10"/>
+  <g transform="translate(128 650.75) rotate(-90)"><text class="measure">1050</text></g>
+<rect x="189" y="372" width="22" height="410" fill="#8d6041"/>
+<rect x="188" y="747.5" width="24" height="34.5" fill="#343e41"/>
+<path d="M188 372h24" stroke="#b07f43" stroke-width="4"/>
+<path d="M242.25 519.5V247q0-20 20-20H312.25q15 0 15 15" fill="none" stroke="#b27a35" stroke-width="7"/>
+<path d="M211 472H242.25" stroke="#b27a35" stroke-width="5"/><path d="M211 410.75H242.25" stroke="#b27a35" stroke-width="5"/>
+<path class="brass" d="M299.75 244.5l6-5h43l6 5Z"/>
+<path d="M299.75 244.5h55" stroke="#283f40" stroke-width="3"/>
+<path d="M305.25 249.5l-28 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M310.75 249.5l-21 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M316.25 249.5l-14 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M321.75 249.5l-7 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M327.25 249.5l0 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M332.75 249.5l7 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M338.25 249.5l14 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M343.75 249.5l21 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/><path d="M349.25 249.5l28 529.5" stroke="#8dbcbf" stroke-dasharray="7 6"/>
+<path d="M200 804V519.5H211" stroke="#7bcbd6" stroke-width="3" stroke-dasharray="6 4" fill="none"/>
+<rect x="211" y="509.5" width="38" height="20" class="brass"/>
+<rect x="249" y="512.5" width="4" height="14" class="ink"/>
+<rect x="236.75" y="487.5" width="11" height="14" class="brass"/>
+<path d="M242.25 490.5v8" stroke="#173d42" stroke-width="10"/>
+<path d="M354.75 244.5H395" class="rule"/><circle cx="354.75" cy="244.5" r="3" fill="#195856"/>
+<text x="405" y="249.5">Ø220 rain head</text>
+<path d="M248.25 494.5H395" class="rule"/><circle cx="248.25" cy="494.5" r="3" fill="#195856"/><text x="405" y="499.5">Flow restrictor</text>
+<path d="M253 519.5H395" class="rule"/><circle cx="253" cy="519.5" r="3" fill="#195856"/><text x="405" y="524.5">Push button</text>
+<path d="M200 681H395" class="rule"/><circle cx="200" cy="681" r="3" fill="#195856"/><text x="405" y="686">Cold supply</text>
+<path d="M53 782H548" stroke="#343e41" stroke-width="2"/>
+<text x="547" y="772" text-anchor="end" class="small">Finished paving</text>
+
+<g transform="translate(752 0)">
+<rect x="-109.2" y="195" width="218.4" height="380" fill="#e6d2b8"/>
+<rect x="-24" y="195" width="48" height="258" class="brass"/>
+<path d="M-15 196V453" stroke="#f6d89e" stroke-width="5"/>
+<g transform="translate(0 271)">
+<rect x="-36.04" y="-50.96" width="72.08" height="101.92" class="ink"/>
+<rect class="brass" x="-40.04" y="-50.96" width="80.08" height="20" rx="3"/><rect class="brass" x="-40.04" y="30.96" width="80.08" height="20" rx="3"/>
+<text y="3" class="enamel" style="font-size:31px">9</text>
+<text y="22" class="enamel" style="font-size:15px">L/min</text>
+</g>
+<g transform="translate(0 453)">
+<circle r="98.28" fill="#b58248"/><circle r="83.72" class="brass"/>
+<circle r="63.7" fill="#263434"/><circle r="56.42" class="brass"/>
+<circle r="45.5" class="ink"/>
+<path d="M0-35Q-16-15-16-6a16 16 0 0 0 32 0Q16-15 0-35" fill="#fff0c9"/>
+<text y="32" class="enamel" style="font-size:21px">20 s</text>
+</g>
+</g>
+<path d="M792.04 271H905" class="rule"/><circle cx="792.04" cy="271" r="3" fill="#195856"/>
+<text x="922" y="244" class="heading">9 L/min flow restrictor</text>
+<text x="922" y="278">Fit a removable restrictor in the riser</text>
+<text x="922" y="303">above the valve. Leave both unions</text>
+<text x="922" y="328">clear of the pipe stays for servicing.</text>
+<path d="M835.72 453H905" class="rule"/><circle cx="835.72" cy="453" r="3" fill="#195856"/>
+<text x="922" y="416" class="heading">Hydraulic push button</text>
+<text x="922" y="450">Press once by hand and release.</text>
+<text x="922" y="475">Water pressure operates the timer.</text>
+<text x="922" y="500">The valve closes after 20 seconds.</text>
+<text x="922" y="525">No wiring or batteries are required.</text>
+<path class="divider" d="M635 607H1290"/>
+<text x="635" y="644" class="kicker">03   /   SITE CHECKS</text>
+<text x="635" y="682">With the rain head fitted, measure the flow and time one complete rinse.</text>
+<text x="635" y="710">Set the valve for 20 seconds and check that one press delivers about 3 L.</text>
+<text x="635" y="753">Confirm outdoor suitability and provision for winter drain-down.</text>
+<text x="635" y="781">Collect shower wastewater separately from stormwater.</text>
+<text x="50" y="870" class="small">Dimensions in mm   /   Heights above paving   /   Fittings shown schematically   /   Confirm product dimensions and operating pressure before installation.</text>
+<g transform="translate(0 900)"><rect width="1340" height="34" fill="#f5f5ef"/>
+<text x="1318" y="23" style="font:16px Arial,sans-serif;fill:#285956;text-anchor:end">Model f48e79a844a1</text></g></svg>
