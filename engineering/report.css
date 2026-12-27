@@ -54,6 +54,9 @@ pre{white-space:pre-wrap;font:inherit;color:#354952}
   .sheets{gap:15px 10px}.sheets a{font-size:13px}.sheets b{margin-right:5px}
   .paper{font-size:15px}h2{font-size:24px}
 }
+@media(max-width:380px){
+  header{padding:0 10px}nav{gap:10px;font-size:12px}
+}
 @media print{
   header,.download,.stamp a{display:none}main{padding:0}body,th,td,a,:root{color:#111;background:white}
   .scroll{overflow:visible}table{font-size:8pt}th,td{white-space:normal!important;padding:4px;overflow-wrap:anywhere}

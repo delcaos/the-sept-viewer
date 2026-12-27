@@ -1,9 +1,9 @@
-import{N as e,t}from"./star-QDHlHJKM.js";import{t as n}from"./icons-DVpantzu.js";var r=e=>document.getElementById(e);function i(e=!1){return`
+import{M as e,t}from"./star-6ZwmYDcd.js";import{t as n}from"./icons-DVpantzu.js";var r=e=>document.getElementById(e);function i(e=!1){return`
   <header>
     <a class="brand" href="./"><img src="${t}" alt="">The Sept</a>
     <span class="location">${e?`Engineering &nbsp; / &nbsp; Draught`:`Building tour &nbsp; / &nbsp; Two-storey sauna`}</span>
     <nav aria-label="Explore">
-      <a href="?house=workshop&focus=precast">${n(`layers`)}Precast</a>
+      <a href="?house=workshop">${n(`cube`)}Workshop</a>
       ${e?`<a href="?house=outside">${n(`section`)}Building tour</a>`:``}
       ${`<a href="./engineering/"${e?` aria-current="true"`:``}>${n(`measure`)}Engineering</a>`}
     </nav>

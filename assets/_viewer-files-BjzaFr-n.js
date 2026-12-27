@@ -1,1 +1,0 @@
-var e=`./assets/parts-2090dcaffa72.json`,t=`./assets/assemblies-2090dcaffa72.glb`,n=`2090dcaffa72`;export{n,t as r,e as t};

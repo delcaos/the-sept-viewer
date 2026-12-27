@@ -1,71 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1190" width="1340" height="1190" role="img" aria-labelledby="title">
-<title id="title">The Sept — outdoor corner plunge, plan and section</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1580" width="1340" height="1580" role="img" aria-labelledby="title">
+<title id="title">The Sept — Fastlane Swim and corner plunge, plan and section</title>
 <style>text{fill:#25383a;font:18px Arial,sans-serif}.centre{text-anchor:middle;font-size:16px}
 .end{text-anchor:end}.title{font:39px Georgia,serif}.key{font:25px Georgia,serif;fill:#1b6363}
-.mark{text-anchor:middle;font:bold 11px Arial,sans-serif;letter-spacing:1px;fill:white}
 .tag{font-weight:bold;letter-spacing:2px;font-size:14px;fill:#1b6363}</style>
-<defs><marker id="flow0" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#174c79"/></marker><marker id="flow1" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#126452"/></marker></defs>
-<rect x="0" y="0" width="1340" height="1190" fill="#faf8f2"/>
-<text x="50" y="44" class="tag">THE SEPT   /   OUTDOOR PLUNGE     /     PLAN AND SECTION</text>
-<text x="50" y="99" class="title">A level plunge around the terrace corner</text>
+<rect x="0" y="0" width="1340" height="1580" fill="#faf8f2"/>
+<text x="50" y="44" class="tag">THE SEPT   /   UPPER TERRACE     /     PLAN AND SECTION</text>
+<text x="50" y="99" class="title">Swim lane and corner plunge</text>
 <path d="M50 126H1290M756 155V573M50 600H1290M50 1120H1290" stroke="#b0a18d"/>
-<g transform="translate(400 278)">
-  <g transform="rotate(-25.714285714285715)">
-    <g transform="scale(0.112)" stroke="#faf8f2" stroke-width="10"><polygon points="1042.6169570121497,2430.1131415945893 2137.1810324673916,1557.2274189923626 337.1022331652707,-700.0000000000005 -2549.9999999999995,-699.9999999999999 -2550,700 -337.1022331652699,700" fill="#bfad91"/><polygon points="1066.3682091035444,2219.314948945575 1926.3828398183775,1533.4761669009679 264.86604034414086,-549.9999999999997 -2399.9999999999995,-549.9999999999997 -2400,549.9999999999998 -264.86604034414086,549.9999999999997" fill="#83c9c2"/><g transform="rotate(90) scale(-1 1)" fill="none" stroke="#25383a">
-    <path d="M-245,2475L-245,2245L245,2245L245,2475" stroke-width="40" stroke-linecap="round"/>
-    <path d="M550,-264.86604034414074L700,-337.10223316527004 M-550,264.86604034414074L-700,337.10223316527004"/></g><polyline points="1496.375524460961,1876.3955579232713 0,0 -2400,-3.410605131648481e-13" stroke="#1b6363" stroke-width="14" stroke-dasharray="65 36" fill="none"/></g>
-    <g transform="translate(-184.24 70)">
-  <rect x="-35" y="-7" width="70" height="14" fill="#126452"/><text x="0" y="4" class="mark">COOL</text></g><rect x="-232.96" y="55.6" width="40.32" height="6" fill="#126452"/>
-    <path d="M-212.8 56.6 Q-199 15 -123 15" stroke="#126452" stroke-width="2.5" fill="none" marker-end="url(#flow1)"/>
-  </g>
-  <g transform="rotate(25.714285714285715)">
-    <g transform="translate(134.4 0)">
-  <path d="M0 -106V106" stroke="#994624" stroke-dasharray="8 5" stroke-width="1.5"/>
-  <text x="-5" y="-113" class="tag">A</text><text x="-5" y="125" class="tag">A</text>
-</g>
-    <g transform="translate(184.24 70)">
-  <rect x="-35" y="-7" width="70" height="14" fill="#174c79"/><text x="0" y="4" class="mark">COLD</text></g><rect x="247.96800000000002" y="53.6" width="17.024" height="6" fill="#174c79"/><rect x="220.64000000000001" y="58.6" width="40.32" height="6" fill="#174c79"/><rect x="220.64000000000001" y="-64.6" width="40.32" height="6" fill="#174c79"/>
-    <g stroke="#174c79" fill="none" marker-end="url(#flow0)">
-      <path d="M256.48 52.6 Q213 -3 157 0" stroke-width="3.5"/>
-      <path d="M159 -12 Q178 -40 240.8 -53.6" stroke-width="2.5"/>
-      <path d="M155 12 Q167 39 227.8 53.6" stroke-width="2.5"/>
-    </g>
-  </g>
-</g>
-<text x="400" y="166" class="centre">Terrace edge</text>
-<text x="400" y="533" class="centre">4,800 mm along the water centreline  ·  2,400 mm each side</text>
-<text x="400" y="562" class="centre">Arrows show the intended currents at one temperature setting.</text>
-<text x="819" y="188" class="key">Cold end · strong current</text><text x="819" y="216" class="">Chilled water returns 165 mm below the surface.</text>
-<text x="819" y="242" class="">Two intake grilles sit 235 mm above the floor.</text>
-<text x="819" y="298" class="key">Cool end · gentle current</text><text x="819" y="326" class="">A wide outlet spreads the flow beside the ladder.</text>
-<text x="819" y="352" class="">The ladder faces the shower.</text>
-<text x="819" y="410" class="key">Variable-speed pump</text><text x="819" y="438" class="">A second pump bypasses the heat exchanger.</text>
-<text x="819" y="464" class="">Verify circulation and suction protection.</text>
-<text x="819" y="521" class="key">5,808 litres before fittings</text><text x="819" y="549" class="">Water sits 100 mm below the level rim.</text>
-<text x="50" y="643" class="tag">A — A     /     COLD SIDE     /     MM ABOVE PATIO</text>
-<g transform="translate(670 1000) scale(0.21 -0.21)"><rect x="700" y="-250" width="520" height="250" fill="#b7b4ab"/><rect x="700" y="-120" width="520" height="120" fill="#e4dfd3"/><polygon points="-700,-250 -700,1262.1320343559642 -550,1200 -550,0 550,0 550,1200 700,1200 700,-250" fill="#bfad91"/><polygon points="-550,1100 -550,0 550,0 550,1100" fill="#83c9c2"/><rect x="-700" y="-500" width="1920" height="40" fill="#b7b4ab"/><rect x="655" y="-450" width="180" height="200" fill="#25383a"/><rect x="-550" y="1086" width="1100" height="14" fill="#1b6363"/></g>
-<path d="M554.5 710H785.5 M554.5 704v12 M785.5 704v12" stroke="#1b6363"/><text x="670" y="699" class="centre">1,100 water width</text>
-<path d="M580 769V1000 M574 769H586 M574 1000H586" stroke="#1b6363" fill="none"/>
-<text x="601" y="890.5" class="">1,100 mm deep</text>
+<g transform="translate(510 303) scale(0.089 -0.089)" stroke="#faf8f2" stroke-width="8"><polygon points="2430.778951422859,-1240 2430.778951422859,1240 -3138.944771284517,1240 -5156.127555403709,-1289.4672051014945 -3686.284368363813,-2461.6280325959137 -2712.068521255806,-1240" fill="#bfad91"/><polygon points="2240.778951422859,-1050 2240.778951422859,1050 -3047.4455937110865,1050 -4889.116511381624,-1259.3822857857283 -3716.3692876795794,-2194.6169885738286 -2803.5676988292366,-1050" fill="#83c9c2"/><polygon points="1750.7789514228589,-370 2240.778951422859,-370 2240.778951422859,370 1750.7789514228589,370" fill="#25383a"/><g transform="translate(-4224.5597512837985,-1789.3486173656515) rotate(141.42857142857142)" fill="none" stroke="#25383a" stroke-width="36">
+  <path d="M-245,95L-245,-155L245,-155L245,95"/></g><g transform="translate(2240.778951422859,-710) rotate(90)">
+    <rect x="-200" y="-42" width="400" height="84" fill="#1b6363"/>
+    <path d="M0 58V630m-68-93 68 93 68-93" fill="none" stroke="#1b6363" stroke-width="36"/>
+  </g><g transform="translate(2240.778951422859,710) rotate(90)">
+    <rect x="-200" y="-42" width="400" height="84" fill="#1b6363"/>
+    <path d="M0 58V630m-68-93 68 93 68-93" fill="none" stroke="#1b6363" stroke-width="36"/>
+  </g><g transform="translate(-3410.8592847687996,-1811.5195621644941) rotate(51.42857142857143)">
+    <rect x="-180" y="-42" width="360" height="84" fill="#1b6363"/>
+    <path d="M0 58V630m-68-93 68 93 68-93" fill="none" stroke="#1b6363" stroke-width="36"/>
+  </g><polyline points="1750.7789514228589,0 1260.7789514228589,0 -409.2210485771411,0 -1199.2210485771411,0"
+  stroke="#174c79" stroke-width="36" stroke-linejoin="round" fill="none"/><polygon points="-539.2210485771411,0 -379.2210485771411,-78 -379.2210485771411,78" fill="#174c79"/><polygon points="910.7789514228589,0 1070.7789514228589,-78 1070.7789514228589,78" fill="#174c79"/><polyline points="-1199.2210485771411,0 -1484.2210485771411,-205 -1379.2210485771411,-390 -999.2210485771411,-465 940.7789514228589,-465 1410.7789514228589,-405 1760.7789514228589,-235"
+  stroke="#ac4c09" stroke-width="36" stroke-linejoin="round" fill="none"/><polygon points="-429.2210485771411,-465 -589.2210485771411,-543 -589.2210485771411,-387" fill="#ac4c09"/><polygon points="750.7789514228589,-465 590.7789514228589,-543 590.7789514228589,-387" fill="#ac4c09"/><polyline points="-1199.2210485771411,0 -1484.2210485771411,205 -1379.2210485771411,390 -999.2210485771411,465 940.7789514228589,465 1410.7789514228589,405 1760.7789514228589,235"
+  stroke="#ac4c09" stroke-width="36" stroke-linejoin="round" fill="none"/><polygon points="-429.2210485771411,465 -589.2210485771411,387 -589.2210485771411,543" fill="#ac4c09"/><polygon points="750.7789514228589,465 590.7789514228589,387 590.7789514228589,543" fill="#ac4c09"/></g>
+<path d="M531.4293266766344 184V424" stroke="#994624" stroke-dasharray="8 5" stroke-width="1.5"/>
+<text x="526.4293266766344" y="176" class="tag">A</text><text x="526.4293266766344" y="442" class="tag">A</text>
+<circle cx="673.8293266766344" cy="404.905" r="4.984" fill="#efc56f" stroke="#25383a" stroke-width="2"/>
+<path d="M673.8293266766344 410.905v11l-10 10h-10" stroke="#25383a" fill="none"/>
+<text x="598.8293266766344" y="441" class="centre">Swim button</text>
+<text x="396" y="171" class="centre">Terrace edge</text>
+<text x="458" y="286" class="centre">Swim</text><text x="197" y="382" class="centre">Plunge</text>
+<path d="M353.42932667663445 460v14m0-7h356m0-7v14" fill="none" stroke="#1b6363"/>
+<text x="531.4293266766344" y="494" class="centre">4,000 swim lane</text>
+<text x="531.4293266766344" y="523" class="centre">Patio side</text>
+<text x="402" y="569" class="centre">One shared pool   /   Ladder at the shower end   /   Dimensions in mm</text>
+<text x="800" y="179" class="key">Fastlane Swim  ·  blue</text><text x="800" y="207" class="">The wall unit projects 490 mm into the lane.</text>
+<text x="800" y="232" class="">The unit has 680 mm clear on either side.</text>
+<text x="800" y="278" class="key">Open return  ·  amber</text><text x="800" y="306" class="">Water returns alongside and below the swimmer</text>
+<text x="800" y="331" class="">to the lower intake. Arrows show example paths.</text>
+<text x="800" y="377" class="key">Chilled returns  ·  green</text><text x="800" y="405" class="">Equal branches feed two 400 × 120 mm grilles.</text>
+<text x="800" y="430" class="">A separate diffuser serves the corner plunge.</text>
+<text x="800" y="476" class="key">Plunge  ·  1,500 wide at the ladder</text><text x="800" y="504" class="">The level floor continues into the plunge.</text>
+<text x="800" y="550" class="key">15,579 litres at the waterline</text><text x="800" y="578" class="">Gross volume before fittings and bathers.</text>
+<text x="50" y="643" class="tag">A — A     /     COVER FITTED     /     MM ABOVE PATIO</text>
+<g transform="translate(659 974) scale(0.19 -0.19)"><polygon points="-1240,-460 -1240,1278.700576850888 -1050,1200 -1050,0 1050,0 1050,1200 1240,1200 1240,-460" fill="#bfad91"/><polygon points="-1050,1100 -1050,0 1050,0 1050,1100" fill="#83c9c2"/><polygon points="-1240,-240 -1220,-240 -1220,1142 -1240,1142" fill="#776c62"/><polygon points="1220,-240 1240,-240 1240,1142 1220,1142" fill="#776c62"/><polygon points="-1220,-240 -1170,-240 -1170,1142 -1220,1142" fill="#ecae4c"/><polygon points="1170,-240 1220,-240 1220,1142 1170,1142" fill="#ecae4c"/><polygon points="-1170,-240 1170,-240 1170,-190 -1170,-190" fill="#ecae4c"/><polygon points="-1170,-190 1170,-190 1170,-18 -1170,-18" fill="#d9d4c9"/><polygon points="-1170,-18 -1065,-18 -1065,1122 -1170,1122" fill="#d9d4c9"/><polygon points="1065,-18 1170,-18 1170,1122 1065,1122" fill="#d9d4c9"/><polygon points="-1170,1122 -1065,1122 -1065,1142 -1170,1142" fill="#994624"/><polygon points="1065,1122 1170,1122 1170,1142 1065,1142" fill="#994624"/><polygon points="-1065,-18 -1050,-18 -1050,1142 -1065,1142" fill="#1b6363"/><polygon points="1050,-18 1065,-18 1065,1142 1050,1142" fill="#1b6363"/><polygon points="-1050,-18 1050,-18 1050,0 -1050,0" fill="#1b6363"/><circle cx="1117.5" cy="585" r="35" fill="#25383a"/><circle cx="1117.5" cy="585" r="19" fill="#83c9c2"/><rect x="-1240" y="-460" width="3000" height="220" fill="#b7b4ab"/><rect x="-640" y="-695" width="300" height="235" fill="#c5d2cf"/><rect x="-340" y="-600" width="2100" height="40" fill="#b7b4ab"/><rect x="1240" y="-240" width="520" height="2" fill="#25383a"/><polygon points="1240,-238 1760,-238 1760,-68.19487610848509 1240,-76.82776424968101" fill="#e4c796"/><polygon points="1240,-76.82776424968101 1760,-68.19487610848509 1760,-60.1948761084851 1240,-68.82776424968101" fill="#006fa2"/><rect x="1240" y="-20" width="520" height="20" fill="#bfad91"/><rect x="-1050" y="1086" width="2100" height="14" fill="#1b6363"/><rect x="-1046" y="1096" width="2092" height="35" fill="#b4c4cc"/></g>
+<path d="M459.5 711H858.5 M459.5 705v12 M858.5 705v12" stroke="#1b6363"/><text x="659" y="700" class="centre">2,100 water width</text>
+<path d="M580 765V974 M574 765H586 M574 974H586" stroke="#1b6363" fill="none"/>
+<text x="601" y="875.5" class="">1,100 mm deep</text>
 <text x="50" y="714" class="key">Terrace edge · 22.5° inward</text>
-<text x="50" y="745" class="">62 mm fall across 150 mm of coping.</text>
-<g transform="translate(68 796) scale(1.52)">
-<polygon points="0,0 150,62.13203435596415 150,120.13203435596415 0,120.13203435596415" fill="#bfad91"/>
-<path d="M0 0H150" stroke="#1b6363" stroke-dasharray="4 3" fill="none"/>
-<path d="M0 0L150 62.13203435596415" stroke="#1b6363" stroke-width="2"/>
-<text x="89" y="23" class="centre">22.5°</text>
+<text x="50" y="745" class="">79 mm fall across 190 mm of coping.</text>
+<g transform="translate(68 796) scale(1.23)">
+<polygon points="0,0 190,78.70057685088796 190,136.70057685088796 0,136.70057685088796" fill="#bfad91"/>
+<path d="M0 0H190" stroke="#1b6363" stroke-dasharray="4 3" fill="none"/>
+<path d="M0 0L190 78.70057685088796" stroke="#1b6363" stroke-width="2"/>
+<text x="112" y="23" class="centre">22.5°</text>
 </g>
-<path d="M309 873H363L513 740.9522727852475" stroke="#1b6363" fill="none"/>
-<text x="507" y="727.9522727852475" class="end">+1,262</text>
-<text x="670" y="805" class="centre">Water +1,100</text>
-<text x="670" y="981" class="centre">Level floor ±0</text>
-<text x="834" y="987" class="">Patio ±0</text>
-<path d="M817 748H984 M976 748V1000 M926.2 1000H984" stroke="#1b6363" fill="none"/>
-<text x="1000" y="794" class="key">Patio rim +1,200</text>
-<text x="1000" y="834" class="">No exterior steps.</text>
-<text x="1000" y="863" class="">The descent to the patio</text>
-<text x="1000" y="887" class="">needs safety review.</text>
-<text x="487" y="1033" class="end">200 mm tank base</text>
-<text x="865" y="1083" class="">2,400 mm clear below ceiling</text>
-<text x="50" y="1161" class="">Concept only. Review entry, exit, fall protection, rescue, structural support, drainage and cooling capacity before construction.</text>
+<path d="M309 873H363L413.4 737.0468903983312" stroke="#1b6363" fill="none"/>
+<text x="407.4" y="724.0468903983312" class="end">+1,279</text>
+<text x="659" y="790" class="centre">Water +1,100</text>
+<text x="659" y="956" class="centre">Level floor ±0</text>
+<text x="944" y="961" class="centre">Level patio</text>
+<path d="M894.6 746H1002 M996 746V974 M993.4 974H1002" stroke="#1b6363" fill="none"/>
+<text x="1011" y="805" class="key">Rim above tile +1,200</text>
+<text x="1011" y="842" class="">20 mm schist veneer.</text>
+<rect x="1011" y="865" width="16" height="16" fill="#ecae4c"/><text x="1036" y="880" class="">50 mm XPS wrap</text>
+<rect x="1011" y="896" width="16" height="16" fill="#994624"/><text x="1036" y="911" class="">20 mm coping break</text>
+<rect x="1011" y="927" width="16" height="16" fill="#25383a"/><text x="1036" y="942" class="">16 mm pipe insulation</text>
+<text x="387.4" y="1033" class="end">220 mm slab</text>
+<path d="M537.4 1015V1110" stroke="#994624" stroke-dasharray="4 3"/>
+<path d="M423.4 1105H537.4 M423.4 1099v12 M537.4 1099v12" stroke="#1b6363"/><text x="480.4" y="1094" class="centre">600 projection</text>
+<text x="602.4" y="1106" class="">Original wall line</text>
+<text x="1011" y="1090" class="">2,400 mm clear below ceiling</text>
+<text x="50" y="1166" class="tag">REMOVABLE THERMAL COVER     /     PLAN</text>
+<g transform="translate(474 1287) scale(.076 -.076)" stroke="#1b6363" stroke-width="14" stroke-linejoin="round"><polygon points="2430.778951422859,-1240 2430.778951422859,1240 -3138.944771284517,1240 -5156.127555403709,-1289.4672051014945 -3686.284368363813,-2461.6280325959137 -2712.068521255806,-1240" fill="#bfad91"/><polygon points="2240.778951422859,-1050 2240.778951422859,1050 -3047.4455937110865,1050 -4889.116511381624,-1259.3822857857283 -3716.3692876795794,-2194.6169885738286 -2803.5676988292366,-1050" fill="#1b6363"/><polygon points="2236.778951422859,-1046 2236.778951422859,-404 1716.7789514228589,-404 1716.7789514228589,404 2236.778951422859,404 2236.778951422859,1046 1363.486364646431,1046 1403.9778373522113,-1046" fill="#dce6e8"/><g transform="translate(1817.9779516196993 -798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(1802.5323516105152 798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="1395.97633896828,-1046 1355.4848662624997,1046 482.1952754126313,1046 563.1782208241921,-1046" fill="#dce6e8"/><g transform="translate(972.3759520133797 -798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(926.039151985828 798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="555.172228971073,-1046 474.1892835595122,1046 -399.0943187977313,1046 -277.6199006803904,-1046" fill="#dce6e8"/><g transform="translate(126.77395240706014 -798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(49.54595236114065 798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="-285.6333760495714,-1046 -407.1077941669123,1046 -1280.3824221676489,1046 -1118.4165313445274,-1046" fill="#dce6e8"/><g transform="translate(-718.8280471992593 -798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(-826.9472472635466 798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="-1126.4404719106603,-1046 -1288.4063627337819,1046 -2161.669040520637,1046 -1959.2116769917357,-1046" fill="#dce6e8"/><g transform="translate(-1564.430046805579 -798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(-1703.440446888234 798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="-1967.2490527886798,-1046 -2169.706416317581,1046 -3042.95418128857,1046 -2800.005345053888,-1046" fill="#dce6e8"/><g transform="translate(-2410.0320464118986 -798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(-2579.9336465129213 798) rotate(90)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="-4883.495226244317,-1258.7489190632912 -4446.451427544688,-1607.2797183023233 -4324.870916182235,-1454.8225792210576 -4259.19707165492,-1507.1957225771912 -4380.777583017373,-1659.652861658457 -4063.354001135354,-1912.7897212131027 -3941.773489772901,-1760.332582131837 -3876.0996452455865,-1812.7057254879705 -3997.6801566080394,-1965.1628645692363 -3717.0026544020166,-2188.9957034365216 -3417.0308357616645,-1812.8429404449705 -4275.551621248469,-496.4117508628167" fill="#dce6e8"/><g transform="translate(-4460.019078168692 -1010.0087084335836) rotate(-38.57142857142858)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(-3686.387969805697 -1868.3240201993808) rotate(-38.57142857142858)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="-4270.2974611259115,-489.823242461401 -3411.7766756391075,-1806.2544320435547 -3112.302001435199,-1430.725068457393 -3662.851000566508,271.89052633368385" fill="#dce6e8"/><g transform="translate(-3883.2835454313217 -286.8052250601502) rotate(-38.57142857142858)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(-3344.9660003694416 -1440.1944121196284) rotate(-38.57142857142858)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="-3656.868793278751,279.3919770042073 -3106.3197941474423,-1423.2236177868697 -2807.7330486459014,-1048.8076815761497 -3050.310261421715,1039.9923184238505" fill="#dce6e8"/><g transform="translate(-3306.54801269395 436.3982583132834) rotate(-38.57142857142858)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><g transform="translate(-3003.544030933186 -1012.064804039876) rotate(-38.57142857142858)"><rect x="-102" y="-28" width="204" height="56" fill="#1b6363"/></g><polygon points="1750.7789514228589,-370 2240.778951422859,-370 2240.778951422859,370 1750.7789514228589,370" fill="#25383a"/><g transform="translate(-4224.5597512837985,-1789.3486173656515) rotate(141.42857142857142)" fill="none" stroke="#25383a" stroke-width="36">
+  <path d="M-245,95L-245,-155L245,-155L245,95"/></g></g>
+<text x="374" y="1500" class="centre">Lift out every panel before entry. The cover cannot carry people.</text>
+<text x="800" y="1170" class="key">9 reflective panels  ·  35 mm</text><text x="800" y="1198" class="">The end panels clear the swim unit and ladder.</text>
+<text x="800" y="1223" class="">Seal the edges and allow for wind restraint.</text>
+<text x="800" y="1268" class="key">Insulated shell  ·  190 mm overall</text><text x="800" y="1296" class="">15 mm tile system, 105 mm concrete allowance,</text>
+<text x="800" y="1321" class="">50 mm XPS and 20 mm schist. Seal the pipe jackets.</text>
+<text x="800" y="1368" class="key">Tank base  ·  240 mm above slab</text><text x="800" y="1396" class="">18 mm floor finish on a 172 mm bed over</text>
+<text x="800" y="1421" class="">50 mm load-rated XPS continuous to the wall.</text>
+<text x="800" y="1466" class="">Verify bearing, fixings, water seals, condensation</text>
+<text x="800" y="1491" class="">and frost protection with the design team.</text>
+<path d="M756 1150V1502M50 1522H1290" stroke="#b0a18d"/>
+<text x="50" y="1557" class="">Concept only. Verify structural loads, entry, exit, fall protection, rescue, water temperature, flow and drainage before construction.</text>
 </svg>

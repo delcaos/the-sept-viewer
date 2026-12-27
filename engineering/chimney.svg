@@ -14,28 +14,28 @@
 <text x="1156" y="49" text-anchor="end" class="caption">THE SEPT  /  CONCEPT SECTION</text>
 <path d="M44 76H1156M496 98V630M44 648H1156" class="rule"/>
 <text class="caption" x="44" y="113">01  /  GROUND FLOOR DATUM</text>
-<rect x="112.625" y="256.25" width="24.750" height="114.75" fill="#b4c5c8"/>
-<rect x="117.125" y="148.23" width="15.750" height="107.95" fill="#c88236"/>
-<rect x="120.428" y="141.5" width="9.144" height="306.36" fill="#263f48"/>
-<path d="M121 141.5v-6M129 141.5v-6" stroke="#955826"/>
-<path d="M115 136.55L125 133.71L135 136.55Z" fill="#955826"/>
-<path d="M44 313.79L112 277.79M138 277.79L180 299.79" class="dim"/>
-<path d="M101 483.5V448.22H149V483.5Z" fill="#d7e9e7" stroke="#263f48" stroke-width="2"/>
-<path d="M45 483.5H179M45 614H179" class="dim"/>
-<g transform="translate(0 141.5)">
-    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">10.500 m</text><text x="312" y="6">Flue outlet</text></g>
-<g transform="translate(0 277.79)">
-    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">7.471 m</text><text x="312" y="6">Roof trim</text></g>
-<g transform="translate(0 371)">
-    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">5.400 m</text><text x="312" y="6">Sauna ceiling</text></g>
-<g transform="translate(0 448.22)">
-    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">3.684 m</text><text x="312" y="6">Firebox ceiling</text></g>
-<g transform="translate(0 483.5)">
-    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">2.900 m</text><text x="312" y="6">Sauna floor</text></g>
+<rect x="112.625" y="251.75" width="24.750" height="114.75" fill="#b4c5c8"/>
+<rect x="117.125" y="143.73" width="15.750" height="107.95" fill="#c88236"/>
+<rect x="120.428" y="137" width="9.144" height="306.36" fill="#263f48"/>
+<path d="M121 137v-6M129 137v-6" stroke="#955826"/>
+<path d="M115 132.05L125 129.21L135 132.05Z" fill="#955826"/>
+<path d="M44 310.57L112 274.57M138 274.57L180 296.57" class="dim"/>
+<path d="M101 479V443.72H149V479Z" fill="#d7e9e7" stroke="#263f48" stroke-width="2"/>
+<path d="M45 479H179M45 614H179" class="dim"/>
+<g transform="translate(0 137)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">10.600 m</text><text x="312" y="6">Flue outlet</text></g>
+<g transform="translate(0 274.57)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">7.543 m</text><text x="312" y="6">Roof trim</text></g>
+<g transform="translate(0 366.5)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">5.500 m</text><text x="312" y="6">Sauna ceiling</text></g>
+<g transform="translate(0 443.72)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">3.784 m</text><text x="312" y="6">Firebox ceiling</text></g>
+<g transform="translate(0 479)">
+    <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">3.000 m</text><text x="312" y="6">Sauna floor</text></g>
 <g transform="translate(0 614)">
     <path d="M123 0H184" class="rule"/><text x="198" y="6" class="value">0.000 m</text><text x="312" y="6">Ground floor</text></g>
-<path d="M65 141.5H108M65 277.79H108M70 141.5V277.79" class="dim"/>
-<text class="value" text-anchor="middle" transform="translate(59 209.64) rotate(-90)">3.029 m</text>
+<path d="M65 137H108M65 274.57H108M70 137V274.57" class="dim"/>
+<text class="value" text-anchor="middle" transform="translate(59 205.79) rotate(-90)">3.057 m</text>
 <text class="caption" x="535" y="113">02  /  GS-406   ·   SECTION BETWEEN STAYS</text>
 <g transform="translate(827 403)">
   <path d="M-190 -122V-230M190 -122V-230" class="rule"/>
@@ -56,7 +56,7 @@
   <path d="M-99.6 94H99.6" class="dim"/>
   <text class="value" y="83" text-anchor="middle">Ø199.2 mm bore</text>
 </g>
-<text class="value" x="535" y="555">Hood peak at 10.673 m   ·   3 external Ø8 mm stays</text>
+<text class="value" x="535" y="555">Hood peak at 10.773 m   ·   3 external Ø8 mm stays</text>
 <text x="535" y="588">Projected opening after deducting stays is 662 cm².</text>
 <text x="535" y="615">That is 2.12 times the 312 cm² flue area.</text>
 <text class="note" x="44" y="679">Cold dimensions. Wall thicknesses exaggerated. Confirm wind restraint, terminal performance and sweeping access before fabrication.</text>
