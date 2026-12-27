@@ -1,22 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1340" height="966" viewBox="0 0 1340 966" role="img" aria-labelledby="title">
-<title id="title">The Sept — corner plunge with a sloped outer rim and no pool railing</title>
-<defs><linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c5e5dd"/><stop offset="1" stop-color="#68aeb1"/></linearGradient></defs>
-<style>
-text{font:17px Arial,sans-serif;fill:#263434;stroke:none}
-.title{font:39px Georgia,serif}.head{font:24px Georgia,serif}
-.tag{font:bold 13px Arial,sans-serif;fill:#155557;letter-spacing:2px}
-.inverse{fill:white}
-</style>
-<rect width="1340" height="966" fill="#faf8f2"/>
-<text x="50" y="44" class="tag">THE SEPT   /   UPPER TERRACE   /   DIMENSIONS IN MILLIMETRES</text>
-<text x="50" y="99" class="title">The corner plunge</text>
-<path d="M50 126H1290 M692 150V548 M50 571H1290 M692 595V852 M50 876H1290" stroke="#b0a18d"/>
-<text x="50" y="164" class="tag">01  /  TERRACE PLAN</text>
-<text x="735" y="164" class="tag">02  /  SECTION A–A   /   ACROSS THE POOL</text>
-<g stroke="#385d57"><g transform="translate(350 341) scale(0.088 -0.088)" stroke-width="8"><polygon points="235.02,-400 2496.85,-1489.24 2737.13,-1405.17 3244.77,-351.03 0,1211.56 -3244.77,-351.03 -2737.13,-1405.17 -2496.85,-1489.24 -235.02,-400" fill="#343e41"/><polygon points="3244.77,-351.03 0,1211.56 -3244.77,-351.03 -3157.99,-531.23 0,989.58 3157.99,-531.23" fill="#343e41"/><polygon points="3231.75,-378.06 0,1178.27 -3231.75,-378.06 -3157.99,-531.23 0,989.58 3157.99,-531.23" fill="#c6bcaa"/><polygon points="262.4,-280 2504.14,-1359.56 2650.58,-1308.32 3049.88,-479.16 0,989.58 -3049.88,-479.16 -2650.58,-1308.32 -2504.14,-1359.56 -262.4,-280" fill="#93c7c2"/></g><text x="350" y="301" text-anchor="middle" class="">1,000 mm deep</text><text x="350" y="324" text-anchor="middle" class="">throughout</text><path d="M55 319.88h33 M612 319.88h33" stroke-width="1.5" fill="none"/><text x="42" y="325.88" text-anchor="middle" class="">A</text><text x="658" y="325.88" text-anchor="middle" class="">A</text><text x="146" y="217" text-anchor="middle" class="">Sloped rim</text><path d="M208 212H240L262 270" stroke-width="1" fill="none"/><text x="119" y="264" text-anchor="middle" class="">Shower end</text><text x="581" y="264" text-anchor="middle" class="">Outer end</text><path d="M350 177v20 M350 408v73" stroke-width="1.5" fill="none"/><text x="350" y="169" text-anchor="middle" class="">B</text><text x="350" y="503" text-anchor="middle" class="">B</text><text x="350" y="539" text-anchor="middle" class="">Sauna side</text><polygon points="725,350 1293,350 1293,369.4 725,369.4" fill="#c6bcaa"/><polygon points="858.02,233.42 858.02,340.3 1159.98,340.3 1159.98,233.42 1197.99,223.9 1204.7,223.9 1204.7,350 813.3,350 813.3,223.9 820.01,223.9" fill="#343e41"/><polygon points="858.02,243.3 858.02,340.3 1159.98,340.3 1159.98,243.3" fill="url(#water)"/><path d="M1162.26 243.3V340.3 M1156.26 243.3h12 M1156.26 340.3h12" stroke-width="1" fill="none"/><text x="1148.26" y="296.8" text-anchor="end" class="">1,000 mm</text><text x="1009" y="205" text-anchor="middle" class="">Water level  +3,700</text><text x="725" y="399" text-anchor="start" class="">Terrace  +2,600</text><text x="1293" y="399" text-anchor="end" class="">Slab  200 mm</text><text x="1009" y="467" text-anchor="middle" class="head">Clear space below the pool</text><text x="1009" y="504" text-anchor="middle" class="">The service room and lobby keep their full ceiling height.</text><text x="1009" y="530" text-anchor="middle" class="">Two pipes connect the pool to the pump cupboard below.</text></g>
-<text x="50" y="607" class="tag">03  /  SECTION B–B   /   THROUGH THE CORNER</text>
-<text x="735" y="607" class="tag">04  /  OUTER RIM   /   SECTION ACROSS THE WALL</text>
-<g stroke="#385d57"><polygon points="78,822 433.83,822 433.83,844.4 78,844.4" fill="#c6bcaa"/><polygon points="433.83,687.39 454.97,676.4 458.7,676.4 458.7,844.4 433.83,844.4" fill="#c6bcaa"/><polygon points="278.2,687.6 291.64,687.6 291.64,822 278.2,822" fill="#343e41"/><polygon points="291.64,810.8 433.83,810.8 433.83,822 291.64,822" fill="#343e41"/><polygon points="291.64,698.8 433.83,698.8 433.83,810.8 291.64,810.8" fill="url(#water)"/><path d="M195 687.6V822 M189 687.6h12 M189 822h12 M458.69523225537 676.4l22 -25h13" stroke-width="1" fill="none"/><text x="182" y="760" text-anchor="end" class="">1,200 mm</text><text x="182" y="782" text-anchor="end" class="">deck-side rim</text><text x="535" y="645" text-anchor="start" class="">Outer crest</text><text x="535" y="668" text-anchor="start" class="">+3,900</text><text x="362.73655396892786" y="760" text-anchor="middle" class="">1,000 mm</text><text x="586" y="775" text-anchor="middle" class="">Schist finish</text><path d="M458.69523225537 790H613" stroke-width="1" fill="none"/><polygon points="866,740.61 993.5,667 1016,667 1016,846 866,846" fill="#c6bcaa"/><polygon points="742,817 866,817 866,846 742,846" fill="url(#water)"/><path d="M993.5 663v-18 M1016 663v-18 M993.5 653H1040" stroke-width="1" fill="none"/><text x="1052" y="659" text-anchor="start" class="">30 mm flat crest</text><path d="M760 667H983.5 M866 740.6121593216773h116" fill="none" stroke-dasharray="5 5"/><path d="M760 667V817 M753 667h14 M753 817h14" stroke-width="1" fill="none"/><text x="772" y="747" text-anchor="start" class="">200 mm</text><path d="M921 740.6121593216773a55 55 0 0 0 -7.368602791855871 -27.499999999999996" stroke-width="1" fill="none"/><text x="942" y="730.6121593216773" text-anchor="middle" class="">30°</text><text x="1052" y="708" text-anchor="start" class="">The bevel slopes into the pool</text><text x="1052" y="732" text-anchor="start" class="">to discourage sitting.</text><text x="1052" y="783" text-anchor="start" class="">The schist continues up</text><text x="1052" y="807" text-anchor="start" class="">from the wall below.</text><path d="M1016 791H1040" stroke-width="1" fill="none"/><text x="941" y="825" text-anchor="middle" class="">200 mm wall</text><text x="800" y="807" text-anchor="middle" class="">Water</text></g>
-<text x="50" y="911" style="fill:#8a4128;font-weight:bold">Concept only. The unguarded rim is 3.9 m above the ground floor. Review fall protection with the designer and council before construction.</text>
-<text x="50" y="937">About 6,484 L at the waterline. Entry and exit remain unresolved. Check terrace loads, waterproofing, rescue and drainage. No jumping or diving.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 1190" width="1340" height="1190" role="img" aria-labelledby="title">
+<title id="title">The Sept — outdoor corner plunge, plan and section</title>
+<style>text{fill:#25383a;font:18px Arial,sans-serif}.centre{text-anchor:middle;font-size:16px}
+.end{text-anchor:end}.title{font:39px Georgia,serif}.key{font:25px Georgia,serif;fill:#1b6363}
+.mark{text-anchor:middle;font:bold 11px Arial,sans-serif;letter-spacing:1px;fill:white}
+.tag{font-weight:bold;letter-spacing:2px;font-size:14px;fill:#1b6363}</style>
+<defs><marker id="flow0" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#174c79"/></marker><marker id="flow1" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#126452"/></marker></defs>
+<rect x="0" y="0" width="1340" height="1190" fill="#faf8f2"/>
+<text x="50" y="44" class="tag">THE SEPT   /   OUTDOOR PLUNGE     /     PLAN AND SECTION</text>
+<text x="50" y="99" class="title">A level plunge around the terrace corner</text>
+<path d="M50 126H1290M756 155V573M50 600H1290M50 1120H1290" stroke="#b0a18d"/>
+<g transform="translate(400 278)">
+  <g transform="rotate(-25.714285714285715)">
+    <g transform="scale(0.112)" stroke="#faf8f2" stroke-width="10"><polygon points="1042.6169570121497,2430.1131415945893 2137.1810324673916,1557.2274189923626 337.1022331652707,-700.0000000000005 -2549.9999999999995,-699.9999999999999 -2550,700 -337.1022331652699,700" fill="#bfad91"/><polygon points="1066.3682091035444,2219.314948945575 1926.3828398183775,1533.4761669009679 264.86604034414086,-549.9999999999997 -2399.9999999999995,-549.9999999999997 -2400,549.9999999999998 -264.86604034414086,549.9999999999997" fill="#83c9c2"/><g transform="rotate(90) scale(-1 1)" fill="none" stroke="#25383a">
+    <path d="M-245,2475L-245,2245L245,2245L245,2475" stroke-width="40" stroke-linecap="round"/>
+    <path d="M550,-264.86604034414074L700,-337.10223316527004 M-550,264.86604034414074L-700,337.10223316527004"/></g><polyline points="1496.375524460961,1876.3955579232713 0,0 -2400,-3.410605131648481e-13" stroke="#1b6363" stroke-width="14" stroke-dasharray="65 36" fill="none"/></g>
+    <g transform="translate(-184.24 70)">
+  <rect x="-35" y="-7" width="70" height="14" fill="#126452"/><text x="0" y="4" class="mark">COOL</text></g><rect x="-232.96" y="55.6" width="40.32" height="6" fill="#126452"/>
+    <path d="M-212.8 56.6 Q-199 15 -123 15" stroke="#126452" stroke-width="2.5" fill="none" marker-end="url(#flow1)"/>
+  </g>
+  <g transform="rotate(25.714285714285715)">
+    <g transform="translate(134.4 0)">
+  <path d="M0 -106V106" stroke="#994624" stroke-dasharray="8 5" stroke-width="1.5"/>
+  <text x="-5" y="-113" class="tag">A</text><text x="-5" y="125" class="tag">A</text>
+</g>
+    <g transform="translate(184.24 70)">
+  <rect x="-35" y="-7" width="70" height="14" fill="#174c79"/><text x="0" y="4" class="mark">COLD</text></g><rect x="247.96800000000002" y="53.6" width="17.024" height="6" fill="#174c79"/><rect x="220.64000000000001" y="58.6" width="40.32" height="6" fill="#174c79"/><rect x="220.64000000000001" y="-64.6" width="40.32" height="6" fill="#174c79"/>
+    <g stroke="#174c79" fill="none" marker-end="url(#flow0)">
+      <path d="M256.48 52.6 Q213 -3 157 0" stroke-width="3.5"/>
+      <path d="M159 -12 Q178 -40 240.8 -53.6" stroke-width="2.5"/>
+      <path d="M155 12 Q167 39 227.8 53.6" stroke-width="2.5"/>
+    </g>
+  </g>
+</g>
+<text x="400" y="166" class="centre">Terrace edge</text>
+<text x="400" y="533" class="centre">4,800 mm along the water centreline  ·  2,400 mm each side</text>
+<text x="400" y="562" class="centre">Arrows show the intended currents at one temperature setting.</text>
+<text x="819" y="188" class="key">Cold end · strong current</text><text x="819" y="216" class="">Chilled water returns 165 mm below the surface.</text>
+<text x="819" y="242" class="">Two intake grilles sit 235 mm above the floor.</text>
+<text x="819" y="298" class="key">Cool end · gentle current</text><text x="819" y="326" class="">A wide outlet spreads the flow beside the ladder.</text>
+<text x="819" y="352" class="">The ladder faces the shower.</text>
+<text x="819" y="410" class="key">Variable-speed pump</text><text x="819" y="438" class="">A second pump bypasses the heat exchanger.</text>
+<text x="819" y="464" class="">Verify circulation and suction protection.</text>
+<text x="819" y="521" class="key">5,808 litres before fittings</text><text x="819" y="549" class="">Water sits 100 mm below the level rim.</text>
+<text x="50" y="643" class="tag">A — A     /     COLD SIDE     /     MM ABOVE PATIO</text>
+<g transform="translate(670 1000) scale(0.21 -0.21)"><rect x="700" y="-250" width="520" height="250" fill="#b7b4ab"/><rect x="700" y="-120" width="520" height="120" fill="#e4dfd3"/><polygon points="-700,-250 -700,1262.1320343559642 -550,1200 -550,0 550,0 550,1200 700,1200 700,-250" fill="#bfad91"/><polygon points="-550,1100 -550,0 550,0 550,1100" fill="#83c9c2"/><rect x="-700" y="-500" width="1920" height="40" fill="#b7b4ab"/><rect x="655" y="-450" width="180" height="200" fill="#25383a"/><rect x="-550" y="1086" width="1100" height="14" fill="#1b6363"/></g>
+<path d="M554.5 710H785.5 M554.5 704v12 M785.5 704v12" stroke="#1b6363"/><text x="670" y="699" class="centre">1,100 water width</text>
+<path d="M580 769V1000 M574 769H586 M574 1000H586" stroke="#1b6363" fill="none"/>
+<text x="601" y="890.5" class="">1,100 mm deep</text>
+<text x="50" y="714" class="key">Terrace edge · 22.5° inward</text>
+<text x="50" y="745" class="">62 mm fall across 150 mm of coping.</text>
+<g transform="translate(68 796) scale(1.52)">
+<polygon points="0,0 150,62.13203435596415 150,120.13203435596415 0,120.13203435596415" fill="#bfad91"/>
+<path d="M0 0H150" stroke="#1b6363" stroke-dasharray="4 3" fill="none"/>
+<path d="M0 0L150 62.13203435596415" stroke="#1b6363" stroke-width="2"/>
+<text x="89" y="23" class="centre">22.5°</text>
+</g>
+<path d="M309 873H363L513 740.9522727852475" stroke="#1b6363" fill="none"/>
+<text x="507" y="727.9522727852475" class="end">+1,262</text>
+<text x="670" y="805" class="centre">Water +1,100</text>
+<text x="670" y="981" class="centre">Level floor ±0</text>
+<text x="834" y="987" class="">Patio ±0</text>
+<path d="M817 748H984 M976 748V1000 M926.2 1000H984" stroke="#1b6363" fill="none"/>
+<text x="1000" y="794" class="key">Patio rim +1,200</text>
+<text x="1000" y="834" class="">No exterior steps.</text>
+<text x="1000" y="863" class="">The descent to the patio</text>
+<text x="1000" y="887" class="">needs safety review.</text>
+<text x="487" y="1033" class="end">200 mm tank base</text>
+<text x="865" y="1083" class="">2,400 mm clear below ceiling</text>
+<text x="50" y="1161" class="">Concept only. Review entry, exit, fall protection, rescue, structural support, drainage and cooling capacity before construction.</text>
 </svg>

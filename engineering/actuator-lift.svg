@@ -16,8 +16,8 @@
     <text x="919.6" y="615.6" text-anchor="end" fill="#455f65">Doors</text>
     <text x="1258.4" y="615.6" text-anchor="end" fill="#455f65">Back</text>
   <line x1="20" x2="1300" y1="830" y2="830" stroke="#183b41" stroke-width="3"/>
-  <text x="645.0" y="854.0" text-anchor="middle">Maintenance floor. Only the anchors go below it.</text>
-  <text x="645.0" y="878.0" text-anchor="middle" fill="#455f65">The first two views are from the doors. Heights in mm from the floor to the underside of the head plate. Cold concept only.</text>
+  <text x="645.0" y="854.0" text-anchor="middle">Equipment plinth. Check the anchors and foundation together.</text>
+  <text x="645.0" y="878.0" text-anchor="middle" fill="#455f65">The first two views are from the doors. Heights in mm from the plinth to the underside of the head plate. Cold concept only.</text>
   <g>
     <rect x="20" y="902" width="1280" height="342" rx="6" fill="#f1f5f4"/>
     <text x="250.0" y="932.0" font-size="18" font-weight="bold" text-anchor="middle">Roller row in plan</text>
