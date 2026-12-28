@@ -1,1 +1,0 @@
-var e=`./engineering/bench-detail.svg`;export{e as t};
