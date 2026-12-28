@@ -1,1 +1,0 @@
-import{vt as e}from"./star-BxFxFjBz.js";function t({pitch:t},n,r){let i=Math.round(Math.atan2(n,r)/e)*e,a=Math.max(0,n*Math.sin(i)+r*Math.cos(i)-t.flat);return{angle:i,level:t.high-a*t.gradient}}export{t};
